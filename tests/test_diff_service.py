@@ -238,3 +238,26 @@ class TestApplyIndexStability:
         ids = [c["change_id"] for c in sorted(removed, key=lambda c: c["current_index"])]
         new_content = diff_service.apply_changes(current, ids, result["changes"])
         assert [f["question"] for f in new_content["faqs"]] == ["D?"]
+
+    def test_numeric_price_from_products_tab_does_not_crash(self, diff_service):
+        current = {"arrangements": [{"name": "Kids Party", "price": 25}, {"name": "Lasergame", "price": 18}]}
+        scraped = {
+            "arrangements": [{"name": "Kids Party", "price": ["€25,00"]}, {"name": "Lasergame", "price": ["€19,90"]}]
+        }
+        result = diff_service.generate_changes(current, scraped)
+        modified = [c for c in result["changes"] if c["type"] == "arrangement" and c["action"] == "MODIFIED"]
+        assert len(modified) == 1
+        assert modified[0]["data"]["name"] == "Lasergame"
+        assert modified[0]["modifications"] == [{"field": "price", "old_value": "18", "new_value": "€19,90"}]
+
+    def test_price_with_extra_text_is_compared_as_text(self, diff_service):
+        current = {"arrangements": [{"name": "Kids Party", "price": "€25,00"}]}
+        scraped = {"arrangements": [{"name": "Kids Party", "price": ["€25,00 p.p."]}]}
+        result = diff_service.generate_changes(current, scraped)
+        assert result["summary"]["total"] == 1
+
+    def test_missing_price_on_one_side(self, diff_service):
+        current = {"arrangements": [{"name": "Kids Party", "price": None}]}
+        scraped = {"arrangements": [{"name": "Kids Party", "price": ["€25,00"]}]}
+        result = diff_service.generate_changes(current, scraped)
+        assert result["changes"][0]["modifications"][0]["old_value"] == "None"

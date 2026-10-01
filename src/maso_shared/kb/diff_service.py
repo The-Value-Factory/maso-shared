@@ -14,10 +14,38 @@ import difflib
 import hashlib
 import json
 import logging
+import re
 
 from .types import DiffChange, DiffResult, DiffSummary, KBContent
 
 logger = logging.getLogger(__name__)
+
+# A bare price like "€18,00", "18.5" or "€ 14": no extra text such as "p.p."
+_PLAIN_PRICE_RE = re.compile(r"^€?\s*(\d+)(?:[.,](\d{1,2}))?$")
+
+
+def _price_list(value) -> list:
+    """Arrangement prices come as a list (scraper), a number (products tab) or a string."""
+    if value is None or value == "":
+        return []
+    if isinstance(value, (list, tuple)):
+        return [v for v in value if v is not None and v != ""]
+    return [value]
+
+
+def _price_key(value) -> tuple:
+    """Comparable key for one price entry, so 18 and "€18,00" count as equal."""
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return (0, float(value))
+    text = str(value).strip()
+    match = _PLAIN_PRICE_RE.match(text)
+    if match:
+        return (0, float(f"{match.group(1)}.{match.group(2) or 0}"))
+    return (1, " ".join(text.lower().split()))
+
+
+def _format_prices(prices: list) -> str:
+    return ", ".join(str(p) for p in prices) if prices else "None"
 
 
 class KBDiffService:
@@ -383,15 +411,15 @@ class KBDiffService:
                         {"field": field, "old_value": curr_item.get(field), "new_value": new_item.get(field)}
                     )
 
-            # Compare price arrays
-            curr_prices = curr_item.get("price", [])
-            new_prices = new_item.get("price", [])
-            if sorted(curr_prices) != sorted(new_prices):
+            # Compare prices; the products tab stores a number where the scraper stores a list
+            curr_prices = _price_list(curr_item.get("price"))
+            new_prices = _price_list(new_item.get("price"))
+            if sorted(map(_price_key, curr_prices)) != sorted(map(_price_key, new_prices)):
                 modifications.append(
                     {
                         "field": "price",
-                        "old_value": ", ".join(curr_prices) if curr_prices else "None",
-                        "new_value": ", ".join(new_prices) if new_prices else "None",
+                        "old_value": _format_prices(curr_prices),
+                        "new_value": _format_prices(new_prices),
                     }
                 )
 
