@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "owner": "Maso-IP B.V. / MaSolution",
+  "documents": [
+    {
+      "id": "maso.privacy_policy",
+      "title": "Privacy Policy",
+      "version": "3.4",
+      "effective_date": "2026-11-26",
+      "source": "maso/website/nl.json",
+      "consumers": ["website"]
+    },
+    {
+      "id": "maso.terms_and_conditions",
+      "title": "Terms and Conditions",
+      "version": "1.1",
+      "effective_date": "2026-12-09",
+      "source": "maso/website/nl.json",
+      "consumers": ["website", "maso_order"]
+    },
+    {
+      "id": "boulesclub.terms_and_conditions",
+      "title": "Boulesclub Terms and Conditions",
+      "version": "2025.1",
+      "effective_date": "2025-12-19",
+      "source": "boulesclub/t_c_new_user.md",
+      "consumers": ["boulesclub"]
+    },
+    {
+      "id": "boulesclub.privacy_policy",
+      "title": "Boulesclub Privacy Policy",
+      "version": "2025.1",
+      "effective_date": "2025-12-20",
+      "source": "boulesclub/privacy_policy.md",
+      "consumers": ["boulesclub"]
+    },
+    {
+      "id": "maso_order.dpa",
+      "title": "Maso Order Data Processing Agreement",
+      "version": "1.0",
+      "effective_date": "2026-11-24",
+      "source": "maso_order/verwerkersovereenkomst_1.0.md",
+      "consumers": ["maso_order"]
+    },
+    {
+      "id": "maso_order.dpa.en",
+      "title": "Maso Order Data Processing Agreement (English)",
+      "version": "1.0",
+      "effective_date": "2026-11-24",
+      "source": "maso_order/verwerkersovereenkomst_1.0.en.md",
+      "consumers": ["maso_order"]
+    },
+    {
+      "id": "maso.legal_specs",
+      "title": "Legal page specification",
+      "version": "3.4",
+      "effective_date": "2026-11-26",
+      "source": "maso/LEGAL_SPECS.md",
+      "consumers": ["website"]
+    }
+  ],
+  "consumers": {
+    "website": {
+      "root": "website",
+      "required": true,
+      "actions": [
+        {
+          "type": "merge_json_key",
+          "source": "maso/website/{locale}.json",
+          "target": "messages/{locale}.json",
+          "key": "legal",
+          "locales": ["da", "de", "en", "es", "fr", "it", "nl", "pl", "pt", "sv"]
+        },
+        {"type": "copy", "source": "maso/LEGAL_SPECS.md", "target": "LEGAL_SPECS.md"},
+        {"type": "typescript_versions", "target": "src/generated/legalVersions.ts", "documents": ["maso.privacy_policy", "maso.terms_and_conditions"]}
+      ]
+    },
+    "boulesclub": {
+      "root": "boulesclub",
+      "required": true,
+      "actions": [
+        {"type": "copy", "source": "boulesclub/t_c_new_user.md", "target": "docs/legal/t_c_new_user.md"},
+        {"type": "copy", "source": "boulesclub/privacy_policy.md", "target": "docs/legal/privacy_policy.md"},
+        {"type": "copy", "source": "boulesclub/datalek_procedure.md", "target": "docs/legal/datalek_procedure.md"},
+        {"type": "copy", "source": "boulesclub/dpia_light.md", "target": "docs/legal/dpia_light.md"},
+        {"type": "copy", "source": "boulesclub/processing_register.md", "target": "docs/legal/processing_register.md"},
+        {"type": "copy", "source": "boulesclub/t_c_booking_customer.md", "target": "docs/legal/t_c_booking_customer.md"},
+        {"type": "copy", "source": "boulesclub/verwerkersovereenkomst.md", "target": "docs/legal/verwerkersovereenkomst.md"},
+        {"type": "copy", "source": "boulesclub/verwerkingsregister.md", "target": "docs/legal/verwerkingsregister.md"},
+        {"type": "assert_json_key", "target": "frontend/src/i18n/locales/{locale}/translation.json", "key": "legal", "required_keys": ["acceptAndContinue", "acceptFailed", "actionRequired", "agreeToPrivacy", "agreeToTerms", "close", "declineAndLogout", "effectiveDate", "loadError", "mustAcceptBoth", "privacyPolicy", "termsAndConditions", "tryAgain", "updatedTermsDescription", "updatedTermsTitle", "version", "versionLabel"], "locales": ["da", "de", "en", "es", "fr", "it", "nl", "pl", "pt", "sv", "tr"]},
+        {"type": "manifest_snapshot", "target": "docs/legal/maso_shared_manifest.json"}
+      ]
+    },
+    "maso_order": {
+      "root": "maso_order",
+      "required": true,
+      "actions": [
+        {"type": "copy", "source": "maso_order/verwerkersovereenkomst_1.0.md", "target": "app/legal/verwerkersovereenkomst_1.0.md"},
+        {"type": "copy", "source": "maso_order/verwerkersovereenkomst_1.0.en.md", "target": "app/legal/verwerkersovereenkomst_1.0.en.md"},
+        {"type": "manifest_snapshot", "target": "app/legal/maso_shared_manifest.json"},
+        {"type": "typescript_versions", "target": "frontend/src/legal/legalVersions.ts", "documents": ["maso.privacy_policy", "maso.terms_and_conditions"]}
+      ]
+    }
+  },
+  "bootstrap": [
+    {"type": "json_key", "from": "website/messages/da.json", "key": "legal", "source": "maso/website/da.json"},
+    {"type": "json_key", "from": "website/messages/de.json", "key": "legal", "source": "maso/website/de.json"},
+    {"type": "json_key", "from": "website/messages/en.json", "key": "legal", "source": "maso/website/en.json"},
+    {"type": "json_key", "from": "website/messages/es.json", "key": "legal", "source": "maso/website/es.json"},
+    {"type": "json_key", "from": "website/messages/fr.json", "key": "legal", "source": "maso/website/fr.json"},
+    {"type": "json_key", "from": "website/messages/it.json", "key": "legal", "source": "maso/website/it.json"},
+    {"type": "json_key", "from": "website/messages/nl.json", "key": "legal", "source": "maso/website/nl.json"},
+    {"type": "json_key", "from": "website/messages/pl.json", "key": "legal", "source": "maso/website/pl.json"},
+    {"type": "json_key", "from": "website/messages/pt.json", "key": "legal", "source": "maso/website/pt.json"},
+    {"type": "json_key", "from": "website/messages/sv.json", "key": "legal", "source": "maso/website/sv.json"},
+    {"type": "copy", "from": "website/LEGAL_SPECS.md", "source": "maso/LEGAL_SPECS.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/t_c_new_user.md", "source": "boulesclub/t_c_new_user.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/privacy_policy.md", "source": "boulesclub/privacy_policy.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/datalek_procedure.md", "source": "boulesclub/datalek_procedure.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/dpia_light.md", "source": "boulesclub/dpia_light.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/processing_register.md", "source": "boulesclub/processing_register.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/t_c_booking_customer.md", "source": "boulesclub/t_c_booking_customer.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/verwerkersovereenkomst.md", "source": "boulesclub/verwerkersovereenkomst.md"},
+    {"type": "copy", "from": "boulesclub/docs/legal/verwerkingsregister.md", "source": "boulesclub/verwerkingsregister.md"},
+    {"type": "copy", "from": "maso_order/app/legal/verwerkersovereenkomst_1.0.md", "source": "maso_order/verwerkersovereenkomst_1.0.md"},
+    {"type": "copy", "from": "maso_order/app/legal/verwerkersovereenkomst_1.0.en.md", "source": "maso_order/verwerkersovereenkomst_1.0.en.md"}
+  ]
+}

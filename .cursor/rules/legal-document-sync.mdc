@@ -1,0 +1,9 @@
+---
+description: Keep shared Maso legal sources synchronized to every consumer
+globs: ["src/maso_shared/legal/**", "**/*legal*", "**/*privacy*", "**/*terms*"]
+alwaysApply: false
+---
+
+For legal changes, follow `src/maso_shared/agent-skills/legal-document-sync/SKILL.md`.
+Run the all-consumer check before editing and the all-consumer sync plus check
+after editing. A partial consumer update is incomplete.

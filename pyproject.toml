@@ -33,6 +33,12 @@ dev = [
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+maso_shared = ["legal/**/*.json", "legal/**/*.md", "agent-skills/**/*.md"]
+
+[project.scripts]
+maso-legal-sync = "maso_shared.legal_sync:main"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]

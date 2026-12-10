@@ -1,0 +1,761 @@
+{
+  "layout": {
+    "version": "Version {version}",
+    "effectiveDate": "Gäller från: {date}",
+    "footer": "Maso-IP B.V. som bedriver verksamhet under namnet MaSolution · masolution.ai · KvK 42024078"
+  },
+  "translationNotice": "Detta är en översättning. Vid avvikelser har den nederländska versionen företräde.",
+  "privacy": {
+    "metaTitle": "Integritetspolicy | MASO",
+    "metaDescription": "Läs MASO:s integritetspolicy. Vi skyddar dina uppgifter enligt GDPR och förklarar öppet hur vi samlar in, använder och skyddar data.",
+    "title": "Integritetspolicy",
+    "articles": [
+      {
+        "title": "Artikel 1 — Om denna integritetspolicy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Maso-IP B.V., som bedriver verksamhet under namnet MaSolution (nedan: ”MaSolution”, ”vi”, ”oss” eller ”vår”), är en leverantör av AI-drivna tjänster för restaurang- och fritidssektorn. Via vår plattform kan gäster och besökare hos våra företagskunder göra bokningar, ställa frågor och kommunicera via röst, e-post, chatt och sms."
+          },
+          {
+            "type": "p",
+            "text": "Denna integritetspolicy förklarar vilka personuppgifter vi behandlar, varför, hur länge vi sparar dem och vilka rättigheter du har. Policyn gäller för alla personer som kontaktar en restaurang- eller fritidsanläggning via MaSolutions tjänster."
+          },
+          {
+            "type": "p",
+            "text": "MaSolution agerar i regel som personuppgiftsbiträde i den mening som avses i dataskyddsförordningen (GDPR), på uppdrag av den restaurang- eller fritidsanläggning som du kontaktar. Den anläggningen är personuppgiftsansvarig för dina personuppgifter. För de tjänster som MaSolution själv tillhandahåller (såsom denna plattform och tillhörande kommunikationskanaler) är MaSolution själv personuppgiftsansvarig."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Kontaktuppgifter",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Uppgift",
+              "Information"
+            ],
+            "rows": [
+              [
+                "Registrerat firmanamn",
+                "Maso-IP B.V."
+              ],
+              [
+                "Handelsnamn",
+                "MaSolution"
+              ],
+              [
+                "KvK-nummer (nederländska handelskammaren)",
+                "42024078"
+              ],
+              [
+                "Besöksadress",
+                "Biezenstraat 20, 6541ZT Nijmegen"
+              ],
+              [
+                "E-postadress (integritet)",
+                "<mail>support@masolution.ai</mail>"
+              ],
+              [
+                "Webbplats",
+                "masolution.ai"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Dataskyddsombud (DSO/DPO):</b> MaSolution har för närvarande inte utsett något dataskyddsombud, eftersom behandlingarnas omfattning ännu inte kräver detta enligt artikel 37 GDPR. MaSolution följer detta löpande och utser ett dataskyddsombud så snart det krävs enligt lag. För alla frågor om integritet kan du kontakta oss via <mail>support@masolution.ai</mail>."
+          },
+          {
+            "type": "p",
+            "text": "<b>Säkerhetsrapporter:</b> Har du hittat en säkerhetsbrist eller sårbarhet i vår applikation? Rapportera det då via <mail>support@masolution.ai</mail>. Vi tar alla rapporter på allvar och svarar så snart som möjligt."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Vilka personuppgifter behandlar vi?",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Kategori",
+              "Exempel",
+              "Via vilken kanal"
+            ],
+            "rows": [
+              [
+                "Identifieringsuppgifter",
+                "Namn, telefonnummer",
+                "Röst, e-post, chatt, sms"
+              ],
+              [
+                "Kontaktuppgifter",
+                "E-postadress, mobiltelefonnummer",
+                "E-post, chatt, sms"
+              ],
+              [
+                "Bokningsuppgifter",
+                "Datum, tid, antal personer, plats",
+                "Alla kanaler"
+              ],
+              [
+                "Kommunikationens innehåll",
+                "Innehåll i samtal, e-postmeddelanden, chattmeddelanden och sms",
+                "Alla kanaler"
+              ],
+              [
+                "Preferenser",
+                "Kostönskemål, tillgänglighetsbehov (om du har lämnat dem)",
+                "Alla kanaler"
+              ],
+              [
+                "Tekniska uppgifter",
+                "IP-adress, enhetstyp (chatt)",
+                "Chatt"
+              ],
+              [
+                "Uppgifter om samtycke till sms (opt-in)",
+                "Tidpunkt, metod och kanal för samtycket",
+                "Sms"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "3.1 Särskilda kategorier av personuppgifter"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution behandlar i princip inga särskilda kategorier av personuppgifter som avses i artikel 9 GDPR. Om du däremot delar kostönskemål eller information om allergier (som utgör uppgifter om hälsa i den mening som avses i artikel 9 GDPR) gäller följande:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Vi behandlar dessa uppgifter enbart på grundval av ditt uttryckliga samtycke (artikel 9.2 a GDPR);",
+              "behandlingen är strikt begränsad till att genomföra din bokningsförfrågan;",
+              "vi sparar inte dessa uppgifter längre än vad som är nödvändigt för detta ändamål."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Ändamål och rättslig grund",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Ändamål",
+              "Rättslig grund (artikel 6 GDPR)",
+              "Förklaring"
+            ],
+            "rows": [
+              [
+                "Behandling av bokningsförfrågningar och frågor",
+                "Art. 6.1 b — fullgörande av avtal",
+                "Nödvändigt för att hantera din förfrågan."
+              ],
+              [
+                "Förbättring av AI-modeller och tjänsten",
+                "Art. 6.1 f — berättigat intresse",
+                "Anonymiserade data. Kan inte härledas till enskilda personer."
+              ],
+              [
+                "Fullgörande av rättsliga förpliktelser",
+                "Art. 6.1 c — rättslig förpliktelse",
+                "T.ex. skatterättslig skyldighet att bevara uppgifter."
+              ],
+              [
+                "Inspelning och analys av telefonsamtal",
+                "Art. 6.1 a — samtycke",
+                "Du informeras i förväg genom ett inspelat meddelande."
+              ],
+              [
+                "Utskick av sms",
+                "Art. 6.1 a — samtycke",
+                "Endast efter uttryckligt samtycke (opt-in). Du kan när som helst avregistrera dig genom att svara STOP."
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "4.1 Sms-kommunikation och samtycke (opt-in)"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution använder sms (via Twilio Inc.) för att skicka bokningsbekräftelser, påminnelser och servicemeddelanden. Vi skickar endast sms om du i förväg har gett ditt samtycke till detta eller om det är nödvändigt för att genomföra din bokning. Du kan lämna detta samtycke via:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "en kryssruta i vårt registrerings- eller bokningsformulär;",
+              "en muntlig bekräftelse under ett telefonsamtal (loggad med tidsstämpel och telefonnummer);",
+              "ett digitalt samtycke (opt-in) via vår plattform."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Varje sms som vi skickar anger hur du avregistrerar dig. Du kan när som helst återkalla ditt samtycke genom att svara STOP på ett sms eller genom att kontakta oss via <mail>support@masolution.ai</mail>. Vi delar inte ditt mobilnummer och dina samtyckesuppgifter med tredje parter för marknadsförings- eller reklamändamål."
+          },
+          {
+            "type": "h3",
+            "text": "4.2 Artificiell intelligens och transparens"
+          },
+          {
+            "type": "p",
+            "text": "När du kommunicerar via röstassistenten (Bobby), chattfunktionen eller andra kanaler hos MaSolution kommunicerar du med ett AI-system. Du informeras om detta i förväg. AI-utdata används inte för beslut med rättsliga följder utan mänsklig inblandning. MaSolution uppfyller därmed transparenskraven i EU AI Act."
+          },
+          {
+            "type": "h3",
+            "text": "4.3 Intresseavvägning avseende berättigat intresse"
+          },
+          {
+            "type": "p",
+            "text": "För behandlingar som grundar sig på berättigat intresse (artikel 6.1 f GDPR) har vi genomfört en intresseavvägning. Vårt intresse av att förbättra våra AI-modeller och tjänster väger enligt vår bedömning tyngre än det eventuella intrånget i din integritet, eftersom vi uteslutande använder anonymiserade och aggregerade data som inte kan härledas till dig. Du har när som helst rätt att invända mot denna behandling (se artikel 8)."
+          },
+          {
+            "type": "h3",
+            "text": "4.4 Uppgifter från Google Business Profile"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution erbjuder företagskunder (restaurang- och fritidsanläggningar) möjligheten att hantera sin Google Business Profile (GBP) via vår plattform. I detta sammanhang behandlar vi uppgifter för den berörda anläggningens räkning och på dess uppdrag. Anläggningen förblir alltid personuppgiftsansvarig för dessa uppgifter; MaSolution agerar som personuppgiftsbiträde."
+          },
+          {
+            "type": "p",
+            "text": "Vi behandlar följande kategorier av uppgifter från Google Business Profile:"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Kategori av GBP-uppgifter",
+              "Ändamål",
+              "Rättslig grund"
+            ],
+            "rows": [
+              [
+                "Information i företagsprofilen (namn, adress, öppettider, beskrivning, foton)",
+                "Hantera och hålla GBP-profilen uppdaterad för anläggningens räkning",
+                "Art. 6.1 b GDPR — fullgörande av avtal med företagskunden"
+              ],
+              [
+                "Kundomdömen och svar (recensioner)",
+                "Analysera recensioner och formulera svar för anläggningens räkning",
+                "Art. 6.1 b GDPR — fullgörande av avtal med företagskunden"
+              ],
+              [
+                "Resultatdata (visningar, klick, sökningar)",
+                "Rapportering till företagskunden om GBP-resultaten",
+                "Art. 6.1 b GDPR — fullgörande av avtal med företagskunden"
+              ],
+              [
+                "Meddelanden via Google Business Profile",
+                "Besvara kundfrågor för anläggningens räkning",
+                "Art. 6.1 b GDPR — fullgörande av avtal med företagskunden"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Åtkomst och säkerhet:</b> MaSolution får åtkomst till en anläggnings Google Business Profile endast efter uttrycklig auktorisering från anläggningen via Googles API (OAuth 2.0). Vi sparar inga inloggningsuppgifter till Google. Åtkomsttoken lagras krypterade och är personligt knutna till anläggningens auktoriserade administratör."
+          },
+          {
+            "type": "p",
+            "text": "<b>Lagringstid:</b> GBP-relaterade uppgifter sparas så länge företagskunden använder vår tjänst för GBP-hantering. Efter avtalets upphörande raderas eller anonymiseras uppgifterna inom 30 dagar, om inte en lagstadgad skyldighet att bevara uppgifterna gäller."
+          },
+          {
+            "type": "p",
+            "text": "<b>Ingen användning för egna ändamål:</b> MaSolution använder uppgifter från kundanläggningars Google Business Profile uteslutande för att fullgöra avtalet med den anläggningen. Vi använder inte dessa uppgifter för egna marknadsföringsändamål, profilering eller annan behandling utanför uppdraget."
+          },
+          {
+            "type": "p",
+            "text": "<b>Google som tredje part:</b> Vid användning av Google Business Profile API gäller även <google>Googles integritetspolicy</google>. MaSolution har ingått de erforderliga personuppgiftsbiträdesavtalen med Google i enlighet med Google API Services User Data Policy."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Lagringstider",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Kategori av uppgifter",
+              "Lagringstid"
+            ],
+            "rows": [
+              [
+                "Bokningar och kommunikationshistorik",
+                "24 månader efter den senaste interaktionen"
+              ],
+              [
+                "Samtalsinspelningar (röst)",
+                "90 dagar, om inte längre tid krävs på grund av ett klagomål eller en tvist"
+              ],
+              [
+                "Sms och register över samtycken (opt-in)",
+                "24 månader efter den senaste interaktionen, logg över samtycken minst 3 år"
+              ],
+              [
+                "Tekniska loggdata",
+                "90 dagar"
+              ],
+              [
+                "Anonymiserade analysdata",
+                "Obegränsat (kan inte härledas till enskilda personer)"
+              ],
+              [
+                "Uppgifter som sparas på grund av en rättslig förpliktelse",
+                "I enlighet med tillämplig lagstadgad lagringstid"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Utlämnande till tredje parter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vi delar dina personuppgifter endast i följande fall:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Med den restaurang- eller fritidsanläggning som du kontaktar (den personuppgiftsansvarige): anläggningen tar emot din bokningsinformation och kommunikation för att behandla din förfrågan.",
+              "Med underbiträden som tillhandahåller tekniska tjänster för vår plattforms drift. Dessa parter är avtalsmässigt bundna av strikta säkerhets- och integritetsskyldigheter.",
+              "Med tillsynsmyndigheter eller rättsliga instanser, om vi är skyldiga att göra detta enligt lag.",
+              "Med myndigheter eller tillsynsmyndigheter vid begäranden som rör nationell säkerhet eller andra rättsliga förpliktelser, däribland begäranden som följer av lagstiftning om nationell säkerhet."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Vi säljer aldrig dina personuppgifter till tredje parter."
+          },
+          {
+            "type": "h3",
+            "text": "6.1 Underbiträden"
+          },
+          {
+            "type": "p",
+            "text": "En aktuell förteckning över våra underbiträden finns tillgänglig på begäran via <mail>support@masolution.ai</mail>."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Överföring utanför EES",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vissa av våra underbiträden (se tabell 6.1) är etablerade utanför Europeiska ekonomiska samarbetsområdet (EES), bland annat i USA. I dessa fall säkerställer vi en adekvat skyddsnivå genom att använda de standardavtalsklausuler som godkänts av Europeiska kommissionen (Standard Contractual Clauses, SCC)."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Dina rättigheter",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Rättighet",
+              "Förklaring"
+            ],
+            "rows": [
+              [
+                "Rätt till tillgång",
+                "Du har rätt att få veta vilka personuppgifter om dig som vi behandlar."
+              ],
+              [
+                "Rätt till rättelse",
+                "Du har rätt att få felaktiga eller ofullständiga uppgifter rättade."
+              ],
+              [
+                "Rätt till radering",
+                "Du har rätt att få dina uppgifter raderade, om vi inte måste spara dem på grund av en rättslig förpliktelse."
+              ],
+              [
+                "Rätt till begränsning av behandling",
+                "Du har rätt att under vissa omständigheter få behandlingen av dina uppgifter begränsad."
+              ],
+              [
+                "Rätt till dataportabilitet",
+                "Du har rätt att få dina uppgifter i ett strukturerat, allmänt använt och maskinläsbart format."
+              ],
+              [
+                "Rätt att göra invändningar",
+                "Du har rätt att invända mot behandling som grundar sig på berättigat intresse."
+              ],
+              [
+                "Rätt att återkalla samtycke",
+                "Om vi behandlar dina uppgifter på grundval av samtycke (däribland sms) har du rätt att när som helst återkalla det."
+              ],
+              [
+                "Rätt att lämna in klagomål",
+                "Du har rätt att lämna in ett klagomål till Autoriteit Persoonsgegevens, den nederländska dataskyddsmyndigheten (autoriteitpersoonsgegevens.nl)."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "För begäran om radering av dina uppgifter kan du kontakta oss via <mail>support@masolution.ai</mail> och ange ”Begäran om radering”. Vi bekräftar din begäran inom 5 arbetsdagar och genomför raderingen inom 30 dagar."
+          },
+          {
+            "type": "p",
+            "text": "För att utöva en rättighet kan du kontakta oss via <mail>support@masolution.ai</mail>. Vi besvarar din begäran inom 30 dagar."
+          },
+          {
+            "type": "h3",
+            "text": "8.1 Automatiserat beslutsfattande"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution använder AI-agenter för att behandla bokningar, besvara frågor och generera förslag. Denna AI-behandling leder inte till beslut med rättsliga följder eller på liknande sätt betydande följder för dig i den mening som avses i artikel 22 GDPR. Alla AI-förslag kontrolleras av medarbetare på den berörda anläggningen. Du har när som helst rätt att begära mänsklig inblandning."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Säkerhet och personuppgiftsincidenter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vi vidtar lämpliga tekniska och organisatoriska åtgärder för att skydda dina personuppgifter mot obehörig åtkomst, förlust, förstöring eller obehörigt röjande. Detta omfattar bland annat kryptering av uppgifter (under överföring och i vila), åtkomstskydd, regelbundna säkerhetskopior och säkerhetstester."
+          },
+          {
+            "type": "p",
+            "text": "Vid en personuppgiftsincident anmäler MaSolution, där det krävs enligt lag, incidenten till Autoriteit Persoonsgegevens inom 72 timmar (artikel 33 GDPR). Om personuppgiftsincidenten medför en hög risk för dina rättigheter och friheter informerar vi även dig så snart som möjligt (artikel 34 GDPR)."
+          },
+          {
+            "type": "h3",
+            "text": "9.1 Data Protection Impact Assessment (DPIA)"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution genomför, där det krävs enligt artikel 35 GDPR, en konsekvensbedömning avseende dataskydd (DPIA) för behandlingar som medför en hög risk. Detta gäller särskilt användningen av AI-behandling och samtalsinspelningar."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Kakor (cookies)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vår webbplats och instrumentpanelen använder kakor (cookies) och liknande tekniker. Vår cookiepolicy finns på <cookies>masolution.ai/cookies</cookies>. Via våra cookieinställningar kan du ge eller återkalla ditt samtycke per kategori. Strikt nödvändiga kakor placeras alltid; för analyskakor och övriga kakor ber vi om ditt samtycke i förväg."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Ändringar i denna integritetspolicy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vi kan komma att uppdatera denna integritetspolicy från tid till annan. Den aktuella versionen finns alltid tillgänglig på <privacyLink>masolution.ai/privacy</privacyLink>. Väsentliga ändringar meddelar vi via e-post eller genom ett meddelande på vår plattform, minst trettio (30) dagar innan de träder i kraft."
+          },
+          {
+            "type": "p",
+            "text": "Tidigare versioner av denna integritetspolicy finns tillgängliga på begäran via <mail>support@masolution.ai</mail>."
+          }
+        ]
+      }
+    ],
+    "footer": "Maso-IP B.V. som bedriver verksamhet under namnet MaSolution · masolution.ai · <mail>support@masolution.ai</mail> · KvK 42024078"
+  },
+  "terms": {
+    "metaTitle": "Allmänna villkor | MASO",
+    "metaDescription": "Läs MASO:s allmänna villkor. All information om våra tjänster, vårt ansvar och villkoren för användning.",
+    "title": "Allmänna villkor",
+    "intro": "Dessa Allmänna villkor gäller för alla MaSolutions tjänster som erbjuds via masolution.ai. Genom att skapa ett Konto eller teckna ett Abonnemang godkänner du dessa villkor. Läs dem noggrant innan du använder våra tjänster. MaSolution registrerar den version du godkänner. När en ny version publiceras måste du granska och godkänna de ändrade villkoren på nytt innan du fortsätter att använda Plattformen.",
+    "articles": [
+      {
+        "title": "Artikel 1 — Definitioner",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Term",
+              "Definition"
+            ],
+            "rows": [
+              [
+                "<b>MaSolution</b>",
+                "Maso-IP B.V., som bedriver verksamhet under namnet MaSolution, med adress Biezenstraat 20, 6541ZT Nijmegen, registrerat hos KvK (nederländska handelskammaren) under nummer 42024078."
+              ],
+              [
+                "<b>Kund</b>",
+                "Den fysiska eller juridiska person som skapar ett Konto eller tecknar ett Abonnemang hos MaSolution."
+              ],
+              [
+                "<b>Plattform</b>",
+                "MaSolutions SaaS-plattform, inklusive alla AI-agenter (Bobby, Chat Agent, Mail Agent, Co-Pilot), instrumentpanelen och tillhörande funktioner, tillgänglig via masolution.ai."
+              ],
+              [
+                "<b>Tjänst</b>",
+                "Alla tjänster som MaSolution erbjuder via Plattformen, däribland AI-driven röst-, chatt-, e-post- och sms-kommunikation för restaurang- och fritidssektorn."
+              ],
+              [
+                "<b>Konto</b>",
+                "Den personliga miljö som en Kund skapar för att få åtkomst till Plattformen."
+              ],
+              [
+                "<b>Abonnemang</b>",
+                "Den betalda åtkomst till Plattformen som Kunden har valt, på grundval av de abonnemangsformer som publiceras på masolution.ai."
+              ],
+              [
+                "<b>Användare</b>",
+                "En fysisk person som använder Plattformen för Kundens räkning."
+              ],
+              [
+                "<b>Innehåll</b>",
+                "Alla uppgifter, texter, filer, bokningar och all kommunikation som Kunden eller Användare för in eller behandlar via Plattformen."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Tillämplighet",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "2.1 Dessa Allmänna villkor gäller för alla erbjudanden, avtal och tjänster från MaSolution, om inte annat uttryckligen har avtalats skriftligen."
+          },
+          {
+            "type": "p",
+            "text": "2.2 Avvikelser från dessa villkor är giltiga endast om de har avtalats skriftligen."
+          },
+          {
+            "type": "p",
+            "text": "2.3 Tillämpligheten av eventuella inköpsvillkor eller andra villkor från Kunden avvisas uttryckligen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Registrering av Konto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "3.1 För att använda Plattformen måste Kunden skapa ett Konto. Kunden garanterar att alla uppgifter som lämnas vid registreringen är korrekta och fullständiga."
+          },
+          {
+            "type": "p",
+            "text": "3.2 Kunden ansvarar för att hålla inloggningsuppgifterna konfidentiella och för all aktivitet som sker under Kontot."
+          },
+          {
+            "type": "p",
+            "text": "3.3 MaSolution förbehåller sig rätten att neka, tillfälligt stänga av eller avsluta ett Konto vid misstanke om missbruk eller överträdelse av dessa villkor."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Tjänster och paket",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "4.1 MaSolution erbjuder via Plattformen AI-drivna kommunikationstjänster för restaurang- och fritidssektorn. Det nuvarande utbudet består av:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "<b>Start</b> — €199/månad exkl. moms: Voice Agent (Bobby), Chat Agent (Charlie), 1 000 samtalsminuter, 100 sms, stöd för 2 språk, instrumentpanel med insikter och samtalshistorik, kunskapsbas.",
+              "<b>Small Business</b> — €320/månad exkl. moms: allt i Start, plus Mail Agent (Max), 1 500 samtalsminuter, 150 sms, stöd för 4 språk, smart hantering av e-post.",
+              "<b>Business X</b> — €399/månad exkl. moms: allt i Small Business, plus 2 500 samtalsminuter, 250 sms, stöd för 10 språk, prioriterad support och onboarding."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ytterligare moduler kommer med tiden att bli tillgängliga som tillägg till varje paket."
+          },
+          {
+            "type": "p",
+            "text": "4.2 MaSolution strävar efter att hålla Tjänsten tillgänglig dygnet runt, alla dagar (24/7), men garanterar inte oavbruten tillgänglighet. Planerat underhåll meddelas, där det är möjligt, minst 48 timmar i förväg."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Priser och betalning",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "5.1 Alla priser anges i euro och exklusive moms, om inte annat anges."
+          },
+          {
+            "type": "p",
+            "text": "5.2 Betalning sker via autogiro (SEPA Direct Debit), iDEAL eller kreditkort, via vår betalningspartner Stripe."
+          },
+          {
+            "type": "p",
+            "text": "5.3 Vid utebliven betalning i rätt tid har MaSolution rätt att tillfälligt stänga av åtkomsten till Plattformen tills det förfallna beloppet har betalats."
+          },
+          {
+            "type": "p",
+            "text": "5.4 MaSolution förbehåller sig rätten att ändra priserna. Prisändringar meddelas skriftligen minst 30 dagar innan de träder i kraft."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Avtalstid och uppsägning",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "6.1 Månadsabonnemang kan sägas upp per månad. Årsabonnemang har en avtalstid på 12 månader och förlängs automatiskt om de inte sägs upp minst 30 dagar före avtalstidens utgång."
+          },
+          {
+            "type": "p",
+            "text": "6.2 Uppsägning sker via instrumentpanelen eller per e-post till info@masolution.ai."
+          },
+          {
+            "type": "p",
+            "text": "6.3 Efter uppsägning förblir Kontot aktivt till slutet av den löpande faktureringsperioden."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Användning av Plattformen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "7.1 Kunden använder Plattformen uteslutande för de ändamål som den är avsedd för."
+          },
+          {
+            "type": "p",
+            "text": "7.2 Kunden får inte använda Plattformen för olagliga ändamål, inklusive men inte begränsat till spridning av skadligt innehåll, intrång i tredje parts rättigheter eller kringgående av säkerhetsåtgärder."
+          },
+          {
+            "type": "p",
+            "text": "7.3 Kunden ansvarar för det lagliga innehåll, de instruktioner och de uppgifter som Kunden och Användarna behandlar via Plattformen samt för att tilldela Användarna lämpliga åtkomsträttigheter."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Immateriella rättigheter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "8.1 Alla immateriella rättigheter till Plattformen, programvaran, AI-modellerna och dokumentationen tillkommer MaSolution."
+          },
+          {
+            "type": "p",
+            "text": "8.2 Kunden behåller alla rättigheter till det Innehåll som behandlas via Plattformen."
+          },
+          {
+            "type": "p",
+            "text": "8.3 Kunden ger MaSolution en begränsad licens att behandla Innehållet i den utsträckning som är nödvändig för att tillhandahålla Tjänsten."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Integritet och behandling av personuppgifter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "9.1 MaSolution behandlar personuppgifter i enlighet med dataskyddsförordningen (GDPR) och Integritetspolicyn, som finns tillgänglig på masolution.ai/privacy."
+          },
+          {
+            "type": "p",
+            "text": "9.2 I den mån MaSolution agerar som personuppgiftsbiträde på uppdrag av Kunden ingår parterna ett personuppgiftsbiträdesavtal."
+          },
+          {
+            "type": "p",
+            "text": "9.3 När Kunden behandlar personuppgifter om sina egna kunder eller andra registrerade via Plattformen ansvarar Kunden fortfarande för ändamål, rättslig grund, information till de registrerade och lagliga instruktioner."
+          },
+          {
+            "type": "p",
+            "text": "9.4 Personuppgiftsbiträdesavtalet omfattar bland annat säkerhet, konfidentialitet, underbiträden och hjälp med begäranden från registrerade. Kunden måste godkänna avtalet innan Plattformen används för sådan behandling."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Ansvar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "10.1 MaSolutions sammanlagda ansvar är begränsat till det belopp som Kunden har betalat i abonnemangsavgifter under de föregående 12 månaderna."
+          },
+          {
+            "type": "p",
+            "text": "10.2 MaSolution ansvarar inte för indirekt skada, följdskada, utebliven vinst eller uteblivna besparingar."
+          },
+          {
+            "type": "p",
+            "text": "10.3 MaSolution ansvarar inte för skada till följd av felaktiga eller ofullständiga AI-utdata. AI-agenterna fungerar som stödjande hjälpmedel; det slutliga ansvaret för beslut ligger hos Kunden."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Force majeure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "11.1 MaSolution är inte skyldigt att fullgöra någon förpliktelse om detta förhindras av force majeure, däribland störningar i internet, elnätet eller telekommunikationsnätet, myndighetsåtgärder och störningar hos leverantörer."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 12 — Sekretess",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "12.1 Parterna förbinder sig att hålla all konfidentiell information som de erhåller från varandra inom ramen för avtalet hemlig. Denna skyldighet gäller även efter avtalets upphörande."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 13 — Ändringar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "13.1 MaSolution förbehåller sig rätten att ändra dessa Allmänna villkor. Ändringar meddelas minst 30 dagar innan de träder i kraft."
+          },
+          {
+            "type": "p",
+            "text": "13.2 Om Kunden inte godtar ändringen har Kunden rätt att säga upp Abonnemanget före dagen för ikraftträdandet."
+          },
+          {
+            "type": "p",
+            "text": "13.3 En ändrad version får ett nytt versionsnummer. MaSolution kan kräva att Kunden granskar och godkänner den nya versionen på nytt. Fram till godkännandet kan åtkomsten till Plattformen begränsas till de funktioner som behövs för att granska eller godkänna ändringen eller avsluta Abonnemanget. Fortsatt användning ersätter inte det registrerade godkännande som krävs."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 14 — Tillämplig lag",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "14.1 Nederländsk rätt är tillämplig på dessa Allmänna villkor och på alla avtal mellan MaSolution och Kunden."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 15 — Tvistlösning",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "15.1 Tvister ska prövas av behörig domstol i domkretsen Gelderland."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 16 — Slutbestämmelser",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "16.1 Om en bestämmelse i dessa villkor är ogiltig eller kan ogiltigförklaras påverkar detta inte giltigheten av övriga bestämmelser."
+          },
+          {
+            "type": "p",
+            "text": "16.2 Vid motstridighet mellan dessa Allmänna villkor och ett separat avtal har det separata avtalet företräde."
+          }
+        ]
+      }
+    ],
+    "acceptance": {
+      "heading": "Genom att skapa ett Konto eller teckna ett Abonnemang hos MaSolution intygar du att du:",
+      "items": [
+        "har läst och godkänner dessa Allmänna villkor",
+        "har läst och förstått Integritetspolicyn",
+        "är minst 18 år gammal och behörig att handla för din organisations räkning",
+        "kommer att granska och godkänna en ny version på nytt innan du fortsätter att använda Plattformen"
+      ],
+      "note": "Alla dokument finns tillgängliga på masolution.ai/legal"
+    },
+    "footer": "Maso-IP B.V. som bedriver verksamhet under namnet MaSolution · KvK 42024078 · Momsregistreringsnummer NL869348528B01 · Biezenstraat 20, 6541ZT Nijmegen · masolution.ai/legal"
+  }
+}

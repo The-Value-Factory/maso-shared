@@ -1,0 +1,761 @@
+{
+  "layout": {
+    "version": "Version {version}",
+    "effectiveDate": "Gültig ab: {date}",
+    "footer": "Maso-IP B.V., handelnd unter dem Namen MaSolution · masolution.ai · KvK 42024078"
+  },
+  "translationNotice": "Dies ist eine Übersetzung. Bei Abweichungen ist die niederländische Fassung maßgeblich.",
+  "privacy": {
+    "metaTitle": "Datenschutzerklärung | MASO",
+    "metaDescription": "Die Datenschutzerklärung von MASO: Wir schützen Ihre Daten gemäß DSGVO und erläutern transparent, wie wir Daten erheben, nutzen und sichern.",
+    "title": "Datenschutzerklärung",
+    "articles": [
+      {
+        "title": "Artikel 1 — Über diese Datenschutzerklärung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Die Maso-IP B.V., handelnd unter dem Namen MaSolution (nachfolgend „MaSolution“, „wir“, „uns“ oder „unser“), ist ein Anbieter KI-gestützter Dienste für die Gastronomie- und Freizeitbranche. Über unsere Plattform können Gäste und Besucher unserer Geschäftskunden Reservierungen vornehmen, Fragen stellen und per Sprache, E-Mail, Chat und SMS kommunizieren."
+          },
+          {
+            "type": "p",
+            "text": "Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten wir verarbeiten, zu welchem Zweck, wie lange wir sie speichern und welche Rechte Ihnen zustehen. Die Erklärung gilt für alle Personen, die über die Dienste von MaSolution mit einem Gastronomie- oder Freizeitbetrieb Kontakt aufnehmen."
+          },
+          {
+            "type": "p",
+            "text": "MaSolution handelt in der Regel als Auftragsverarbeiter im Sinne der DSGVO, im Auftrag des Gastronomie- oder Freizeitbetriebs, mit dem Sie Kontakt aufnehmen. Dieser Betrieb ist der Verantwortliche für Ihre personenbezogenen Daten. Für die Dienste, die MaSolution selbst anbietet (etwa diese Plattform und die zugehörigen Kommunikationskanäle), ist MaSolution selbst Verantwortlicher."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Kontaktdaten",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Angabe",
+              "Information"
+            ],
+            "rows": [
+              [
+                "Satzungsmäßiger Name",
+                "Maso-IP B.V."
+              ],
+              [
+                "Handelsname",
+                "MaSolution"
+              ],
+              [
+                "KvK-Nummer (niederländische Handelskammer)",
+                "42024078"
+              ],
+              [
+                "Geschäftsanschrift",
+                "Biezenstraat 20, 6541ZT Nijmegen"
+              ],
+              [
+                "E-Mail-Adresse (Datenschutz)",
+                "<mail>support@masolution.ai</mail>"
+              ],
+              [
+                "Website",
+                "masolution.ai"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Datenschutzbeauftragter (DSB/DPO):</b> MaSolution hat derzeit keinen Datenschutzbeauftragten benannt, da der Umfang der Verarbeitungen dies gemäß Artikel 37 DSGVO noch nicht erfordert. MaSolution überprüft dies fortlaufend und benennt einen Datenschutzbeauftragten, sobald dies gesetzlich vorgeschrieben ist. Bei allen Fragen zum Datenschutz können Sie sich an <mail>support@masolution.ai</mail> wenden."
+          },
+          {
+            "type": "p",
+            "text": "<b>Sicherheitsmeldungen:</b> Haben Sie eine Sicherheitslücke oder Schwachstelle in unserer Anwendung gefunden? Dann melden Sie diese bitte an <mail>support@masolution.ai</mail>. Wir nehmen alle Meldungen ernst und reagieren so schnell wie möglich."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Welche personenbezogenen Daten verarbeiten wir?",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Kategorie",
+              "Beispiele",
+              "Über welchen Kanal"
+            ],
+            "rows": [
+              [
+                "Identifikationsdaten",
+                "Name, Telefonnummer",
+                "Sprache, E-Mail, Chat, SMS"
+              ],
+              [
+                "Kontaktdaten",
+                "E-Mail-Adresse, Mobiltelefonnummer",
+                "E-Mail, Chat, SMS"
+              ],
+              [
+                "Reservierungsdaten",
+                "Datum, Uhrzeit, Personenzahl, Standort",
+                "Alle Kanäle"
+              ],
+              [
+                "Kommunikationsinhalte",
+                "Inhalt von Gesprächen, E-Mails, Chatnachrichten und SMS-Nachrichten",
+                "Alle Kanäle"
+              ],
+              [
+                "Präferenzen",
+                "Ernährungswünsche, Bedürfnisse im Hinblick auf Barrierefreiheit (sofern von Ihnen angegeben)",
+                "Alle Kanäle"
+              ],
+              [
+                "Technische Daten",
+                "IP-Adresse, Gerätetyp (Chat)",
+                "Chat"
+              ],
+              [
+                "SMS-Opt-in-Daten",
+                "Zeitpunkt, Methode und Kanal der Einwilligung",
+                "SMS"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "3.1 Besondere Kategorien personenbezogener Daten"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution verarbeitet grundsätzlich keine besonderen Kategorien personenbezogener Daten im Sinne von Artikel 9 DSGVO. Teilen Sie jedoch Ernährungswünsche oder Allergieinformationen mit (die als Gesundheitsdaten im Sinne von Artikel 9 DSGVO gelten), gilt Folgendes:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Wir verarbeiten diese Daten ausschließlich auf der Grundlage Ihrer ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO);",
+              "die Verarbeitung ist strikt auf die Ausführung Ihrer Reservierungsanfrage beschränkt;",
+              "wir speichern diese Daten nicht länger, als es für diesen Zweck erforderlich ist."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Zwecke und Rechtsgrundlagen",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Zweck",
+              "Rechtsgrundlage (Art. 6 DSGVO)",
+              "Erläuterung"
+            ],
+            "rows": [
+              [
+                "Bearbeitung von Reservierungsanfragen und Fragen",
+                "Art. 6 Abs. 1 lit. b — Vertragserfüllung",
+                "Erforderlich, um Ihre Anfrage zu bearbeiten."
+              ],
+              [
+                "Verbesserung der KI-Modelle und des Dienstes",
+                "Art. 6 Abs. 1 lit. f — berechtigtes Interesse",
+                "Anonymisierte Daten. Kein Personenbezug herstellbar."
+              ],
+              [
+                "Erfüllung gesetzlicher Pflichten",
+                "Art. 6 Abs. 1 lit. c — rechtliche Verpflichtung",
+                "Z. B. steuerliche Aufbewahrungspflicht."
+              ],
+              [
+                "Aufzeichnung und Analyse von Telefongesprächen",
+                "Art. 6 Abs. 1 lit. a — Einwilligung",
+                "Sie werden vorab durch eine Sprachansage informiert."
+              ],
+              [
+                "Versand von SMS-Nachrichten",
+                "Art. 6 Abs. 1 lit. a — Einwilligung",
+                "Ausschließlich nach ausdrücklichem Opt-in. Sie können sich jederzeit mit STOP abmelden."
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "4.1 SMS-Kommunikation und Opt-in"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution nutzt SMS (über Twilio Inc.) für den Versand von Reservierungsbestätigungen, Erinnerungen und Servicemitteilungen. Wir versenden SMS-Nachrichten ausschließlich, wenn Sie hierzu vorab Ihre Einwilligung erteilt haben oder wenn dies für die Durchführung Ihrer Reservierung erforderlich ist. Diese Einwilligung können Sie erteilen über:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "ein Kontrollkästchen in unserem Registrierungs- oder Buchungsformular;",
+              "eine mündliche Bestätigung während eines Telefongesprächs (protokolliert mit Zeitstempel und Telefonnummer);",
+              "ein digitales Opt-in über unsere Plattform."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Jede von uns versandte SMS-Nachricht enthält einen Hinweis darauf, wie Sie sich abmelden können. Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie auf eine SMS-Nachricht mit STOP antworten oder sich an <mail>support@masolution.ai</mail> wenden. Wir geben Ihre Mobilfunknummer und Ihre Opt-in-Daten nicht zu Marketing- oder Werbezwecken an Dritte weiter."
+          },
+          {
+            "type": "h3",
+            "text": "4.2 Künstliche Intelligenz und Transparenz"
+          },
+          {
+            "type": "p",
+            "text": "Wenn Sie über den Sprachassistenten (Bobby), die Chatfunktion oder andere Kanäle von MaSolution kommunizieren, kommunizieren Sie mit einem KI-System. Darüber werden Sie vorab informiert. Die KI-Ausgaben werden nicht ohne menschliches Eingreifen für Entscheidungen mit Rechtswirkung verwendet. MaSolution erfüllt damit die Transparenzpflichten des EU AI Act."
+          },
+          {
+            "type": "h3",
+            "text": "4.3 Interessenabwägung beim berechtigten Interesse"
+          },
+          {
+            "type": "p",
+            "text": "Für Verarbeitungen auf der Grundlage des berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO) haben wir eine Interessenabwägung vorgenommen. Unser Interesse an der Verbesserung unserer KI-Modelle und Dienstleistungen überwiegt nach unserer Beurteilung den möglichen Eingriff in Ihre Privatsphäre, da wir ausschließlich anonymisierte und aggregierte Daten verwenden, die keinen Rückschluss auf Ihre Person zulassen. Sie haben jederzeit das Recht, dieser Verarbeitung zu widersprechen (siehe Artikel 8)."
+          },
+          {
+            "type": "h3",
+            "text": "4.4 Daten aus Google Business Profile"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution bietet Geschäftskunden (Gastronomie- und Freizeitbetrieben) die Möglichkeit, ihr Google Business Profile (GBP) über unsere Plattform zu verwalten. In diesem Rahmen verarbeiten wir Daten im Namen und im Auftrag des jeweiligen Betriebs. Der Betrieb bleibt jederzeit Verantwortlicher für diese Daten; MaSolution tritt als Auftragsverarbeiter auf."
+          },
+          {
+            "type": "p",
+            "text": "Wir verarbeiten die folgenden Kategorien von Google-Business-Profile-Daten:"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Kategorie der GBP-Daten",
+              "Zweck",
+              "Rechtsgrundlage"
+            ],
+            "rows": [
+              [
+                "Unternehmensprofilinformationen (Name, Adresse, Öffnungszeiten, Beschreibung, Fotos)",
+                "Verwaltung und Aktualisierung des GBP-Profils im Namen des Betriebs",
+                "Art. 6 Abs. 1 lit. b DSGVO — Erfüllung des Vertrags mit dem Geschäftskunden"
+              ],
+              [
+                "Kundenbewertungen und Antworten darauf (Reviews)",
+                "Analyse von Bewertungen und Verfassen von Antworten im Namen des Betriebs",
+                "Art. 6 Abs. 1 lit. b DSGVO — Erfüllung des Vertrags mit dem Geschäftskunden"
+              ],
+              [
+                "Leistungsdaten (Aufrufe, Klicks, Suchanfragen)",
+                "Berichterstattung an den Geschäftskunden über die GBP-Leistung",
+                "Art. 6 Abs. 1 lit. b DSGVO — Erfüllung des Vertrags mit dem Geschäftskunden"
+              ],
+              [
+                "Nachrichten über Google Business Profile",
+                "Beantwortung von Kundenanfragen im Namen des Betriebs",
+                "Art. 6 Abs. 1 lit. b DSGVO — Erfüllung des Vertrags mit dem Geschäftskunden"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Zugriff und Sicherheit:</b> MaSolution erhält Zugriff auf das Google Business Profile eines Betriebs ausschließlich nach ausdrücklicher Autorisierung durch den Betrieb über die Google-API (OAuth 2.0). Wir speichern keine Google-Anmeldedaten. Zugriffstoken werden verschlüsselt gespeichert und sind personengebunden an den autorisierten Administrator des Betriebs."
+          },
+          {
+            "type": "p",
+            "text": "<b>Speicherdauer:</b> GBP-bezogene Daten werden so lange gespeichert, wie der Geschäftskunde unseren GBP-Verwaltungsdienst nutzt. Nach Beendigung des Vertrags werden die Daten innerhalb von 30 Tagen gelöscht oder anonymisiert, sofern keine gesetzliche Aufbewahrungspflicht besteht."
+          },
+          {
+            "type": "p",
+            "text": "<b>Keine Nutzung für eigene Zwecke:</b> MaSolution verwendet Google-Business-Profile-Daten von Kundenbetrieben ausschließlich zur Erfüllung des Vertrags mit dem jeweiligen Betrieb. Wir verwenden diese Daten nicht für eigene Marketingzwecke, Profiling oder sonstige Verarbeitungen außerhalb des Auftrags."
+          },
+          {
+            "type": "p",
+            "text": "<b>Google als Dritter:</b> Bei der Nutzung der Google Business Profile API gelten zusätzlich die <google>Datenschutzbestimmungen von Google</google>. MaSolution hat mit Google die erforderlichen Auftragsverarbeitungsverträge gemäß der Google API Services User Data Policy geschlossen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Speicherfristen",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Datenkategorie",
+              "Speicherfrist"
+            ],
+            "rows": [
+              [
+                "Reservierungen und Kommunikationsverlauf",
+                "24 Monate nach der letzten Interaktion"
+              ],
+              [
+                "Gesprächsaufzeichnungen (Sprache)",
+                "90 Tage, sofern nicht für eine Beschwerde oder Streitigkeit länger erforderlich"
+              ],
+              [
+                "SMS-Nachrichten und Opt-in-Nachweise",
+                "24 Monate nach der letzten Interaktion, Opt-in-Protokoll mindestens 3 Jahre"
+              ],
+              [
+                "Technische Protokolldaten",
+                "90 Tage"
+              ],
+              [
+                "Anonymisierte Analysedaten",
+                "Unbegrenzt (kein Personenbezug herstellbar)"
+              ],
+              [
+                "Aufgrund gesetzlicher Verpflichtung gespeicherte Daten",
+                "Entsprechend der geltenden gesetzlichen Aufbewahrungsfrist"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Weitergabe an Dritte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wir geben Ihre personenbezogenen Daten ausschließlich in den folgenden Fällen weiter:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "An den Gastronomie- oder Freizeitbetrieb, mit dem Sie Kontakt aufnehmen (den Verantwortlichen): Dieser erhält Ihre Reservierungsinformationen und Ihre Kommunikation, um Ihre Anfrage zu bearbeiten.",
+              "An Unterauftragsverarbeiter, die technische Dienstleistungen für den Betrieb unserer Plattform erbringen. Diese sind vertraglich an strenge Sicherheits- und Datenschutzpflichten gebunden.",
+              "An Aufsichtsbehörden oder Gerichte, sofern wir hierzu gesetzlich verpflichtet sind.",
+              "An Behörden oder Aufsichtsbehörden im Fall von Ersuchen der nationalen Sicherheit oder sonstiger gesetzlicher Verpflichtungen, einschließlich Ersuchen, die sich aus Gesetzen zur nationalen Sicherheit ergeben."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Wir verkaufen Ihre personenbezogenen Daten niemals an Dritte."
+          },
+          {
+            "type": "h3",
+            "text": "6.1 Unterauftragsverarbeiter"
+          },
+          {
+            "type": "p",
+            "text": "Eine aktuelle Liste unserer Unterauftragsverarbeiter ist auf Anfrage unter <mail>support@masolution.ai</mail> erhältlich."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Übermittlung außerhalb des EWR",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Einige unserer Unterauftragsverarbeiter (siehe Tabelle 6.1) haben ihren Sitz außerhalb des Europäischen Wirtschaftsraums (EWR), unter anderem in den Vereinigten Staaten. In diesen Fällen gewährleisten wir ein angemessenes Schutzniveau durch die Verwendung der von der Europäischen Kommission genehmigten Standardvertragsklauseln (Standard Contractual Clauses, SCCs)."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Ihre Rechte",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Recht",
+              "Erläuterung"
+            ],
+            "rows": [
+              [
+                "Recht auf Auskunft",
+                "Sie haben das Recht zu erfahren, welche personenbezogenen Daten wir über Sie verarbeiten."
+              ],
+              [
+                "Recht auf Berichtigung",
+                "Sie haben das Recht, unrichtige oder unvollständige Daten berichtigen zu lassen."
+              ],
+              [
+                "Recht auf Löschung",
+                "Sie haben das Recht, Ihre Daten löschen zu lassen, sofern wir diese nicht aufgrund einer gesetzlichen Verpflichtung aufbewahren müssen."
+              ],
+              [
+                "Recht auf Einschränkung der Verarbeitung",
+                "Sie haben das Recht, unter bestimmten Umständen die Verarbeitung Ihrer Daten einschränken zu lassen."
+              ],
+              [
+                "Recht auf Datenübertragbarkeit",
+                "Sie haben das Recht, Ihre Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten."
+              ],
+              [
+                "Widerspruchsrecht",
+                "Sie haben das Recht, einer Verarbeitung auf der Grundlage des berechtigten Interesses zu widersprechen."
+              ],
+              [
+                "Recht auf Widerruf der Einwilligung",
+                "Sofern wir Ihre Daten auf der Grundlage einer Einwilligung verarbeiten (einschließlich SMS), haben Sie das Recht, diese jederzeit zu widerrufen."
+              ],
+              [
+                "Recht auf Beschwerde",
+                "Sie haben das Recht, eine Beschwerde bei der Autoriteit Persoonsgegevens (niederländische Datenschutzbehörde, autoriteitpersoonsgegevens.nl) einzureichen."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Für Anträge auf Löschung Ihrer Daten wenden Sie sich bitte unter Angabe des Betreffs „Antrag auf Datenlöschung“ an <mail>support@masolution.ai</mail>. Wir bestätigen Ihren Antrag innerhalb von 5 Werktagen und führen die Löschung innerhalb von 30 Tagen durch."
+          },
+          {
+            "type": "p",
+            "text": "Um ein Recht auszuüben, können Sie sich an <mail>support@masolution.ai</mail> wenden. Wir beantworten Ihren Antrag innerhalb von 30 Tagen."
+          },
+          {
+            "type": "h3",
+            "text": "8.1 Automatisierte Entscheidungsfindung"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution setzt KI-Agenten für die Bearbeitung von Reservierungen, die Beantwortung von Fragen und die Erstellung von Vorschlägen ein. Diese KI-Verarbeitung führt nicht zu Entscheidungen, die Ihnen gegenüber rechtliche Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen, im Sinne von Artikel 22 DSGVO. Alle KI-Vorschläge werden von Mitarbeitenden des jeweiligen Betriebs überprüft. Sie haben jederzeit das Recht, ein menschliches Eingreifen zu verlangen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Sicherheit und Datenschutzverletzungen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wir treffen geeignete technische und organisatorische Maßnahmen, um Ihre personenbezogenen Daten vor unbefugtem Zugriff, Verlust, Vernichtung oder unbefugter Offenlegung zu schützen. Dazu gehören unter anderem die Verschlüsselung von Daten (bei der Übertragung und im Ruhezustand), Zugriffsschutz, regelmäßige Backups und Sicherheitstests."
+          },
+          {
+            "type": "p",
+            "text": "Im Fall einer Verletzung des Schutzes personenbezogener Daten (Datenpanne) meldet MaSolution diese, soweit gesetzlich vorgeschrieben, innerhalb von 72 Stunden an die Autoriteit Persoonsgegevens (Artikel 33 DSGVO). Hat die Datenpanne voraussichtlich ein hohes Risiko für Ihre Rechte und Freiheiten zur Folge, benachrichtigen wir auch Sie so schnell wie möglich (Artikel 34 DSGVO)."
+          },
+          {
+            "type": "h3",
+            "text": "9.1 Data Protection Impact Assessment (DPIA)"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution führt, soweit gemäß Artikel 35 DSGVO erforderlich, für Verarbeitungen mit hohem Risiko eine Datenschutz-Folgenabschätzung (DPIA) durch. Dies gilt insbesondere für den Einsatz von KI-Verarbeitung und Gesprächsaufzeichnungen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Cookies",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Unsere Website und das Dashboard verwenden Cookies und vergleichbare Technologien. Unsere Cookie-Richtlinie ist unter <cookies>masolution.ai/cookies</cookies> abrufbar. Über unsere Cookie-Einstellungen können Sie Ihre Einwilligung je Kategorie erteilen oder widerrufen. Unbedingt erforderliche Cookies werden stets gesetzt; für Analyse- und sonstige Cookies holen wir vorab Ihre Einwilligung ein."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Änderungen dieser Datenschutzerklärung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Die aktuelle Fassung ist stets unter <privacyLink>masolution.ai/privacy</privacyLink> abrufbar. Wesentliche Änderungen kündigen wir per E-Mail oder durch einen Hinweis auf unserer Plattform mindestens dreißig (30) Tage vor ihrem Inkrafttreten an."
+          },
+          {
+            "type": "p",
+            "text": "Frühere Fassungen dieser Datenschutzerklärung sind auf Anfrage unter <mail>support@masolution.ai</mail> erhältlich."
+          }
+        ]
+      }
+    ],
+    "footer": "Maso-IP B.V., handelnd unter dem Namen MaSolution · masolution.ai · <mail>support@masolution.ai</mail> · KvK 42024078"
+  },
+  "terms": {
+    "metaTitle": "Allgemeine Geschäftsbedingungen | MASO",
+    "metaDescription": "Die Allgemeinen Geschäftsbedingungen von MASO: alle Informationen zu unseren Leistungen, zur Haftung und zu den Nutzungsbedingungen.",
+    "title": "Allgemeine Geschäftsbedingungen",
+    "intro": "Diese Allgemeinen Geschäftsbedingungen gelten für alle Dienste von MaSolution, die über masolution.ai angeboten werden. Mit der Erstellung eines Accounts oder dem Abschluss eines Abonnements erklären Sie sich mit diesen Bedingungen einverstanden. Bitte lesen Sie sie sorgfältig durch, bevor Sie unsere Dienste nutzen. MaSolution protokolliert die von Ihnen akzeptierte Version. Bei einer neuen Version müssen Sie die geänderten Bedingungen erneut prüfen und akzeptieren, bevor Sie die Plattform weiter nutzen.",
+    "articles": [
+      {
+        "title": "Artikel 1 — Begriffsbestimmungen",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Begriff",
+              "Definition"
+            ],
+            "rows": [
+              [
+                "<b>MaSolution</b>",
+                "Maso-IP B.V., handelnd unter dem Namen MaSolution, mit Sitz in Biezenstraat 20, 6541ZT Nijmegen, eingetragen bei der KvK (niederländische Handelskammer) unter der Nummer 42024078."
+              ],
+              [
+                "<b>Kunde</b>",
+                "Die natürliche oder juristische Person, die bei MaSolution einen Account erstellt oder ein Abonnement abschließt."
+              ],
+              [
+                "<b>Plattform</b>",
+                "Die SaaS-Plattform von MaSolution, einschließlich aller KI-Agenten (Bobby, Chat Agent, Mail Agent, Co-Pilot), des Dashboards und der zugehörigen Funktionen, erreichbar über masolution.ai."
+              ],
+              [
+                "<b>Dienst</b>",
+                "Alle von MaSolution über die Plattform angebotenen Dienste, darunter KI-gestützte Sprach-, Chat-, E-Mail- und SMS-Kommunikation für die Gastronomie- und Freizeitbranche."
+              ],
+              [
+                "<b>Account</b>",
+                "Der persönliche Bereich, den ein Kunde erstellt, um Zugang zur Plattform zu erhalten."
+              ],
+              [
+                "<b>Abonnement</b>",
+                "Der vom Kunden gewählte kostenpflichtige Zugang zur Plattform auf der Grundlage der auf masolution.ai veröffentlichten Abonnementformen."
+              ],
+              [
+                "<b>Nutzer</b>",
+                "Eine natürliche Person, die die Plattform im Namen des Kunden nutzt."
+              ],
+              [
+                "<b>Inhalte</b>",
+                "Alle Daten, Texte, Dateien, Reservierungen und Kommunikation, die der Kunde oder Nutzer über die Plattform eingeben oder verarbeiten."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Geltungsbereich",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "2.1 Diese Allgemeinen Geschäftsbedingungen gelten für alle Angebote, Verträge und Dienste von MaSolution, sofern nicht ausdrücklich schriftlich etwas anderes vereinbart wurde."
+          },
+          {
+            "type": "p",
+            "text": "2.2 Abweichungen von diesen Bedingungen sind nur wirksam, wenn sie schriftlich vereinbart wurden."
+          },
+          {
+            "type": "p",
+            "text": "2.3 Der Geltung etwaiger Einkaufs- oder sonstiger Bedingungen des Kunden wird ausdrücklich widersprochen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Account-Registrierung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "3.1 Zur Nutzung der Plattform muss der Kunde einen Account erstellen. Der Kunde gewährleistet, dass alle bei der Registrierung gemachten Angaben richtig und vollständig sind."
+          },
+          {
+            "type": "p",
+            "text": "3.2 Der Kunde ist für die Geheimhaltung seiner Anmeldedaten sowie für alle Aktivitäten verantwortlich, die unter seinem Account stattfinden."
+          },
+          {
+            "type": "p",
+            "text": "3.3 MaSolution behält sich das Recht vor, einen Account bei Verdacht auf Missbrauch oder Verstoß gegen diese Bedingungen abzulehnen, zu sperren oder zu kündigen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Leistungen und Pakete",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "4.1 MaSolution bietet über die Plattform KI-gestützte Kommunikationsdienste für die Gastronomie- und Freizeitbranche an. Das aktuelle Angebot umfasst:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "<b>Start</b> — €199/Monat zzgl. USt.: Voice Agent (Bobby), Chat Agent (Charlie), 1.000 Gesprächsminuten, 100 SMS-Nachrichten, 2 unterstützte Sprachen, Dashboard mit Auswertungen und Gesprächsverlauf, Wissensdatenbank.",
+              "<b>Small Business</b> — €320/Monat zzgl. USt.: alle Leistungen von Start, zusätzlich Mail Agent (Max), 1.500 Gesprächsminuten, 150 SMS-Nachrichten, 4 unterstützte Sprachen, intelligente E-Mail-Bearbeitung.",
+              "<b>Business X</b> — €399/Monat zzgl. USt.: alle Leistungen von Small Business, zusätzlich 2.500 Gesprächsminuten, 250 SMS-Nachrichten, 10 unterstützte Sprachen, Priority Support und Onboarding."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Zusätzliche Module werden künftig als Erweiterung zu jedem Paket verfügbar sein."
+          },
+          {
+            "type": "p",
+            "text": "4.2 MaSolution bemüht sich, den Dienst rund um die Uhr (24/7) verfügbar zu halten, garantiert jedoch keine ununterbrochene Verfügbarkeit. Geplante Wartungsarbeiten werden nach Möglichkeit mindestens 48 Stunden im Voraus angekündigt."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Preise und Zahlung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "5.1 Alle Preise verstehen sich in Euro und zuzüglich USt., sofern nicht anders angegeben."
+          },
+          {
+            "type": "p",
+            "text": "5.2 Die Zahlung erfolgt per Lastschrift (SEPA Direct Debit), iDEAL oder Kreditkarte über unseren Zahlungsdienstleister Stripe."
+          },
+          {
+            "type": "p",
+            "text": "5.3 Bei nicht fristgerechter Zahlung ist MaSolution berechtigt, den Zugang zur Plattform bis zur Begleichung des geschuldeten Betrags zu sperren."
+          },
+          {
+            "type": "p",
+            "text": "5.4 MaSolution behält sich das Recht vor, die Preise anzupassen. Preisänderungen werden mindestens 30 Tage vor ihrem Inkrafttreten schriftlich angekündigt."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Laufzeit und Kündigung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "6.1 Monatsabonnements sind monatlich kündbar. Jahresabonnements haben eine Laufzeit von 12 Monaten und verlängern sich automatisch, sofern sie nicht mindestens 30 Tage vor Ablauf der Laufzeit gekündigt werden."
+          },
+          {
+            "type": "p",
+            "text": "6.2 Die Kündigung erfolgt über das Dashboard oder per E-Mail an info@masolution.ai."
+          },
+          {
+            "type": "p",
+            "text": "6.3 Nach der Kündigung bleibt der Account bis zum Ende des laufenden Abrechnungszeitraums aktiv."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Nutzung der Plattform",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "7.1 Der Kunde nutzt die Plattform ausschließlich für die Zwecke, für die sie bestimmt ist."
+          },
+          {
+            "type": "p",
+            "text": "7.2 Es ist dem Kunden untersagt, die Plattform für rechtswidrige Zwecke zu nutzen, einschließlich, aber nicht beschränkt auf die Verbreitung schädlicher Inhalte, die Verletzung von Rechten Dritter oder die Umgehung von Sicherheitsmaßnahmen."
+          },
+          {
+            "type": "p",
+            "text": "7.3 Der Kunde ist für die rechtmäßigen Inhalte, Anweisungen und Daten verantwortlich, die der Kunde und die Nutzer über die Plattform verarbeiten, sowie für die Vergabe angemessener Zugriffsrechte an Nutzer."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Geistiges Eigentum",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "8.1 Alle Rechte des geistigen Eigentums an der Plattform, der Software, den KI-Modellen und der Dokumentation liegen bei MaSolution."
+          },
+          {
+            "type": "p",
+            "text": "8.2 Der Kunde behält alle Rechte an den Inhalten, die über die Plattform verarbeitet werden."
+          },
+          {
+            "type": "p",
+            "text": "8.3 Der Kunde räumt MaSolution eine beschränkte Lizenz zur Verarbeitung der Inhalte ein, soweit dies für die Erbringung des Dienstes erforderlich ist."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Datenschutz und Datenverarbeitung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "9.1 MaSolution verarbeitet personenbezogene Daten gemäß der Datenschutz-Grundverordnung (DSGVO) und der Datenschutzerklärung, abrufbar unter masolution.ai/privacy."
+          },
+          {
+            "type": "p",
+            "text": "9.2 Soweit MaSolution als Auftragsverarbeiter im Auftrag des Kunden tätig wird, schließen die Parteien einen Auftragsverarbeitungsvertrag."
+          },
+          {
+            "type": "p",
+            "text": "9.3 Verarbeitet der Kunde personenbezogene Daten eigener Kunden oder anderer betroffener Personen über die Plattform, bleibt der Kunde für Zwecke, Rechtsgrundlagen, Informationen der betroffenen Personen und rechtmäßige Anweisungen verantwortlich."
+          },
+          {
+            "type": "p",
+            "text": "9.4 Der Auftragsverarbeitungsvertrag regelt unter anderem Sicherheit, Vertraulichkeit, Unterauftragsverarbeiter und Unterstützung bei Anfragen betroffener Personen. Der Kunde muss diesen Vertrag akzeptieren, bevor die Plattform für eine solche Verarbeitung genutzt wird."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Haftung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "10.1 Die Gesamthaftung von MaSolution ist auf den Betrag beschränkt, den der Kunde in den vorangegangenen 12 Monaten an Abonnementgebühren gezahlt hat."
+          },
+          {
+            "type": "p",
+            "text": "10.2 MaSolution haftet nicht für indirekte Schäden, Folgeschäden, entgangenen Gewinn oder entgangene Einsparungen."
+          },
+          {
+            "type": "p",
+            "text": "10.3 MaSolution haftet nicht für Schäden infolge unrichtiger oder unvollständiger KI-Ausgaben. Die KI-Agenten dienen als unterstützende Hilfsmittel; die letztendliche Verantwortung für Entscheidungen liegt beim Kunden."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Höhere Gewalt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "11.1 MaSolution ist nicht zur Erfüllung einer Verpflichtung verpflichtet, wenn diese durch höhere Gewalt verhindert wird, darunter Störungen des Internets, des Stromnetzes oder des Telekommunikationsnetzes, behördliche Maßnahmen sowie Störungen bei Zulieferern."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 12 — Geheimhaltung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "12.1 Die Parteien verpflichten sich zur Geheimhaltung aller vertraulichen Informationen, die sie im Rahmen des Vertrags voneinander erhalten. Diese Verpflichtung gilt auch nach Beendigung des Vertrags fort."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 13 — Änderungen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "13.1 MaSolution behält sich das Recht vor, diese Allgemeinen Geschäftsbedingungen zu ändern. Änderungen werden mindestens 30 Tage vor ihrem Inkrafttreten angekündigt."
+          },
+          {
+            "type": "p",
+            "text": "13.2 Ist der Kunde mit der Änderung nicht einverstanden, hat der Kunde das Recht, das Abonnement vor dem Datum des Inkrafttretens zu kündigen."
+          },
+          {
+            "type": "p",
+            "text": "13.3 Eine geänderte Version erhält eine neue Versionsnummer. MaSolution kann verlangen, dass der Kunde die neue Version erneut prüft und akzeptiert. Bis zur Annahme kann der Zugang auf die Funktionen beschränkt werden, die zur Prüfung oder Annahme der Änderung oder zur Beendigung des Abonnements erforderlich sind. Die weitere Nutzung ersetzt nicht die erforderliche dokumentierte Annahme."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 14 — Anwendbares Recht",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "14.1 Auf diese Allgemeinen Geschäftsbedingungen und alle Verträge zwischen MaSolution und dem Kunden findet niederländisches Recht Anwendung."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 15 — Streitbeilegung",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "15.1 Streitigkeiten werden dem zuständigen Gericht im Gerichtsbezirk Gelderland vorgelegt."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 16 — Schlussbestimmungen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "16.1 Ist eine Bestimmung dieser Bedingungen nichtig oder anfechtbar, so bleibt die Wirksamkeit der übrigen Bestimmungen davon unberührt."
+          },
+          {
+            "type": "p",
+            "text": "16.2 Im Fall eines Widerspruchs zwischen diesen Allgemeinen Geschäftsbedingungen und einem gesonderten Vertrag hat der gesonderte Vertrag Vorrang."
+          }
+        ]
+      }
+    ],
+    "acceptance": {
+      "heading": "Mit der Erstellung eines Accounts oder dem Abschluss eines Abonnements bei MaSolution erklären Sie:",
+      "items": [
+        "diese Allgemeinen Geschäftsbedingungen gelesen zu haben und zu akzeptieren",
+        "die Datenschutzerklärung gelesen und verstanden zu haben",
+        "mindestens 18 Jahre alt und befugt zu sein, im Namen Ihrer Organisation zu handeln",
+        "eine neue Version erneut zu prüfen und zu akzeptieren, bevor die Plattform weiter genutzt wird"
+      ],
+      "note": "Alle Dokumente sind unter masolution.ai/legal abrufbar"
+    },
+    "footer": "Maso-IP B.V., handelnd unter dem Namen MaSolution · KvK 42024078 · USt. NL869348528B01 · Biezenstraat 20, 6541ZT Nijmegen · masolution.ai/legal"
+  }
+}
