@@ -1,0 +1,835 @@
+{
+  "layout": {
+    "version": "Versie {version}",
+    "effectiveDate": "Ingangsdatum: {date}",
+    "footer": "Maso-IP B.V. handelend onder de naam MaSolution · masolution.ai · KvK 42024078"
+  },
+  "translationNotice": "Dit is een vertaling. Bij verschillen is de Nederlandse versie leidend.",
+  "privacy": {
+    "metaTitle": "Privacyverklaring | MASO",
+    "metaDescription": "Lees de privacyverklaring van MASO. Wij beschermen jouw gegevens conform de AVG/GDPR en leggen transparant uit hoe we data verzamelen, gebruiken en beveiligen.",
+    "title": "Privacyverklaring",
+    "articles": [
+      {
+        "title": "Artikel 1 — Over deze privacyverklaring",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Maso-IP B.V., handelend onder de naam MaSolution (hierna: ‘MaSolution’, ‘wij’, ‘ons’ of ‘onze’), is een aanbieder van AI-gestuurde diensten voor de horeca- en leisuresector. Via ons platform kunnen gasten en bezoekers van onze zakelijke klanten reserveringen maken, vragen stellen en communiceren via stem, e-mail, chat en SMS."
+          },
+          {
+            "type": "p",
+            "text": "Deze privacyverklaring legt uit welke persoonsgegevens wij verwerken, waarom, hoe lang wij ze bewaren en welke rechten u heeft. De verklaring is van toepassing op alle personen die contact opnemen met een horeca- of leisurelocatie via de diensten van MaSolution."
+          },
+          {
+            "type": "p",
+            "text": "MaSolution handelt doorgaans als verwerker in de zin van de AVG, in opdracht van de horeca- of leisurelocatie waarmee u contact opneemt. Die locatie is de verwerkingsverantwoordelijke voor uw persoonsgegevens. Voor de diensten die MaSolution zelf aanbiedt (zoals dit platform en de bijbehorende communicatiekanalen) is MaSolution zelf verwerkingsverantwoordelijke."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Contactgegevens",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Gegeven",
+              "Informatie"
+            ],
+            "rows": [
+              [
+                "Statutaire naam",
+                "Maso-IP B.V."
+              ],
+              [
+                "Handelsnaam",
+                "MaSolution"
+              ],
+              [
+                "KvK-nummer",
+                "42024078"
+              ],
+              [
+                "Vestigingsadres",
+                "Biezenstraat 20, 6541ZT Nijmegen"
+              ],
+              [
+                "E-mailadres (privacy)",
+                "<mail>support@masolution.ai</mail>"
+              ],
+              [
+                "Website",
+                "masolution.ai"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Functionaris Gegevensbescherming (FG/DPO):</b> MaSolution heeft op dit moment geen Functionaris Gegevensbescherming aangesteld, aangezien de omvang van de verwerkingen dit op grond van artikel 37 AVG nog niet vereist. MaSolution houdt dit doorlopend in de gaten en stelt een FG aan zodra dit wettelijk vereist is. Voor alle privacyvragen kunt u contact opnemen via <mail>support@masolution.ai</mail>."
+          },
+          {
+            "type": "p",
+            "text": "<b>Beveiligingsmeldingen:</b> Heeft u een beveiligingslek of kwetsbaarheid gevonden in onze applicatie? Meld dit dan via <mail>support@masolution.ai</mail>. Wij nemen alle meldingen serieus en reageren zo snel mogelijk."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Welke persoonsgegevens verwerken wij?",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Categorie",
+              "Voorbeelden",
+              "Via welk kanaal"
+            ],
+            "rows": [
+              [
+                "Identificatiegegevens",
+                "Naam, telefoonnummer",
+                "Stem, e-mail, chat, SMS"
+              ],
+              [
+                "Contactgegevens",
+                "E-mailadres, mobiel telefoonnummer",
+                "E-mail, chat, SMS"
+              ],
+              [
+                "Reserveringsgegevens",
+                "Datum, tijd, aantal personen, locatie",
+                "Alle kanalen"
+              ],
+              [
+                "Communicatie-inhoud",
+                "Inhoud van gesprekken, e-mails, chatberichten en SMS-berichten",
+                "Alle kanalen"
+              ],
+              [
+                "Voorkeuren",
+                "Dieetwensen, toegankelijkheidsbehoeften (indien door u verstrekt)",
+                "Alle kanalen"
+              ],
+              [
+                "Technische gegevens",
+                "IP-adres, apparaattype (chat)",
+                "Chat"
+              ],
+              [
+                "SMS opt-in gegevens",
+                "Toestemmingstijdstip, -methode en -kanaal",
+                "SMS"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "3.1 Bijzondere persoonsgegevens"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution verwerkt in beginsel geen bijzondere categorieen persoonsgegevens als bedoeld in artikel 9 AVG. Indien u echter dieetwensen of allergie-informatie deelt (die kwalificeren als gezondheidsgegevens in de zin van artikel 9 AVG), geldt het volgende:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Wij verwerken deze gegevens uitsluitend op basis van uw uitdrukkelijke toestemming (artikel 9 lid 2 sub a AVG);",
+              "de verwerking is strikt beperkt tot het uitvoeren van uw reserveringsverzoek;",
+              "wij bewaren deze gegevens niet langer dan noodzakelijk voor dit doel."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Doeleinden en rechtsgrondslagen",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Doel",
+              "Grondslag (AVG art. 6)",
+              "Toelichting"
+            ],
+            "rows": [
+              [
+                "Verwerken van reserveringsverzoeken en vragen",
+                "Art. 6 lid 1 sub b — uitvoering overeenkomst",
+                "Noodzakelijk om uw verzoek af te handelen."
+              ],
+              [
+                "Verbetering van AI-modellen en de dienst",
+                "Art. 6 lid 1 sub f — gerechtvaardigd belang",
+                "Geanonimiseerde data. Geen herleidbaarheid tot personen."
+              ],
+              [
+                "Naleven van wettelijke verplichtingen",
+                "Art. 6 lid 1 sub c — wettelijke verplichting",
+                "Bijv. fiscale bewaarplicht."
+              ],
+              [
+                "Opnemen en analyseren van telefoongesprekken",
+                "Art. 6 lid 1 sub a — toestemming",
+                "U wordt vooraf geinformeerd via een ingesproken bericht."
+              ],
+              [
+                "Verzenden van SMS-berichten",
+                "Art. 6 lid 1 sub a — toestemming",
+                "Uitsluitend na expliciete opt-in. U kunt zich te allen tijde afmelden via STOP."
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "4.1 SMS-communicatie en opt-in"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution maakt gebruik van SMS (via Twilio Inc.) voor het verzenden van reserveringsbevestigingen, herinneringen en servicemeldingen. Wij sturen uitsluitend SMS-berichten indien u hiervoor vooraf toestemming heeft gegeven of indien dit noodzakelijk is voor de uitvoering van uw reservering. Deze toestemming kunt u verlenen via:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "een checkbox op ons registratie- of boekingsformulier;",
+              "een mondelinge bevestiging tijdens een telefoongesprek (gelogd met tijdstempel en telefoonnummer);",
+              "een digitale opt-in via ons platform."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Elk SMS-bericht dat wij versturen vermeldt hoe u zich kunt afmelden. U kunt uw toestemming te allen tijde intrekken door STOP te antwoorden op een SMS-bericht, of door contact op te nemen via <mail>support@masolution.ai</mail>. Wij delen uw mobiele nummer en opt-in gegevens niet met derden voor marketing- of promotionele doeleinden."
+          },
+          {
+            "type": "h3",
+            "text": "4.2 Kunstmatige intelligentie en transparantie"
+          },
+          {
+            "type": "p",
+            "text": "Wanneer u communiceert via de stemassistent (Bobby), chatfunctie of andere kanalen van MaSolution, communiceert u met een AI-systeem. U wordt hierover vooraf geinformeerd. De AI-output wordt niet gebruikt voor beslissingen met rechtsgevolgen zonder menselijke tussenkomst. MaSolution voldoet hiermee aan de transparantieverplichtingen van de EU AI Act."
+          },
+          {
+            "type": "h3",
+            "text": "4.3 Belangenafweging gerechtvaardigd belang"
+          },
+          {
+            "type": "p",
+            "text": "Voor verwerkingen op grond van gerechtvaardigd belang (artikel 6 lid 1 sub f AVG) hebben wij een belangenafweging uitgevoerd. Ons belang bij de verbetering van onze AI-modellen en dienstverlening weegt in onze beoordeling op tegen de mogelijke inbreuk op uw privacy, omdat wij uitsluitend geanonimiseerde en geaggregeerde data gebruiken die niet tot u herleidbaar is. U heeft te allen tijde het recht bezwaar te maken tegen deze verwerking (zie artikel 8)."
+          },
+          {
+            "type": "h3",
+            "text": "4.4 Google Business Profile-gegevens"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution biedt zakelijke klanten (horeca- en leisurelocaties) de mogelijkheid om hun Google Business Profile (GBP) te beheren via ons platform. In dat kader verwerken wij gegevens namens en in opdracht van de betreffende locatie. De locatie blijft te allen tijde verwerkingsverantwoordelijke voor deze gegevens; MaSolution treedt op als verwerker."
+          },
+          {
+            "type": "p",
+            "text": "Wij verwerken de volgende categorieën Google Business Profile-gegevens:"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Categorie GBP-gegevens",
+              "Doel",
+              "Rechtsgrondslag"
+            ],
+            "rows": [
+              [
+                "Bedrijfsprofielinformatie (naam, adres, openingstijden, beschrijving, foto's)",
+                "Beheren en actueel houden van het GBP-profiel namens de locatie",
+                "Art. 6 lid 1 sub b AVG — uitvoering overeenkomst met de zakelijke klant"
+              ],
+              [
+                "Klantbeoordelingen en -reacties (reviews)",
+                "Analyseren van reviews en opstellen van reacties namens de locatie",
+                "Art. 6 lid 1 sub b AVG — uitvoering overeenkomst met de zakelijke klant"
+              ],
+              [
+                "Prestatiegegevens (weergaven, klikken, zoekopdrachten)",
+                "Rapportage aan de zakelijke klant over de GBP-prestaties",
+                "Art. 6 lid 1 sub b AVG — uitvoering overeenkomst met de zakelijke klant"
+              ],
+              [
+                "Berichten via Google Business Profile",
+                "Beantwoorden van klantvragen namens de locatie",
+                "Art. 6 lid 1 sub b AVG — uitvoering overeenkomst met de zakelijke klant"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "<b>Toegang en beveiliging:</b> MaSolution verkrijgt toegang tot het Google Business Profile van een locatie uitsluitend na expliciete autorisatie door de locatie via de Google-API (OAuth 2.0). Wij bewaren geen Google-inloggegevens. Toegangstokens worden versleuteld opgeslagen en zijn persoonsgebonden aan de geautoriseerde beheerder van de locatie."
+          },
+          {
+            "type": "p",
+            "text": "<b>Bewaartermijn:</b> GBP-gerelateerde gegevens worden bewaard zolang de zakelijke klant gebruikmaakt van onze GBP-beheerdienst. Na beëindiging van de overeenkomst worden de gegevens binnen 30 dagen verwijderd of geanonimiseerd, tenzij een wettelijke bewaarplicht van toepassing is."
+          },
+          {
+            "type": "p",
+            "text": "<b>Geen gebruik voor eigen doeleinden:</b> MaSolution gebruikt Google Business Profile-gegevens van klantlocaties uitsluitend ten behoeve van de uitvoering van de overeenkomst met die locatie. Wij gebruiken deze gegevens niet voor eigen marketingdoeleinden, profilering of andere verwerkingen buiten de opdracht."
+          },
+          {
+            "type": "p",
+            "text": "<b>Google als derde partij:</b> Bij het gebruik van de Google Business Profile API zijn tevens de <google>Privacyvoorwaarden van Google</google> van toepassing. MaSolution heeft met Google de vereiste verwerkersovereenkomsten gesloten conform de Google API Services User Data Policy."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Bewaartermijnen",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Categorie gegevens",
+              "Bewaartermijn"
+            ],
+            "rows": [
+              [
+                "Gastgegevens bij reserveringen en bestellingen (naam, telefoonnummer, e-mailadres, opmerkingen)",
+                "12 maanden na uw laatste reservering of bestelling bij die locatie; daarna geanonimiseerd"
+              ],
+              [
+                "Gespreksopnamen (stem)",
+                "90 dagen, tenzij langer nodig voor een klacht of geschil"
+              ],
+              [
+                "Stem voor spraakherkenning",
+                "Niet opgeslagen; alleen verwerkt tijdens het gesprek"
+              ],
+              [
+                "Transcripten en gesprekslogs",
+                "12 maanden"
+              ],
+              [
+                "E-mails (kopie van de gekoppelde mailbox van de locatie)",
+                "Zolang de locatie de mailbox gekoppeld heeft; verwijderd binnen 7 dagen na ontkoppelen, en uiterlijk 90 dagen na het einde van de overeenkomst met de locatie"
+              ],
+              [
+                "Bevestigingsmails die wij namens de locatie versturen",
+                "90 dagen"
+              ],
+              [
+                "Chatgesprekken",
+                "12 maanden"
+              ],
+              [
+                "SMS-berichten en opt-in records",
+                "24 maanden na laatste interactie, opt-in log minimaal 3 jaar"
+              ],
+              [
+                "Technische logdata",
+                "Maximaal 30 dagen"
+              ],
+              [
+                "Geanonimiseerde analysedata",
+                "Onbeperkt (niet herleidbaar tot personen)"
+              ],
+              [
+                "Gegevens bewaard o.b.v. wettelijke verplichting",
+                "Overeenkomstig de toepasselijke wettelijke bewaartermijn"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Na het einde van de overeenkomst met een locatie verwijderen wij alle gegevens van die locatie binnen 90 dagen. Een locatie kan met ons een andere termijn afspreken."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Verstrekking aan derden",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wij delen uw persoonsgegevens uitsluitend in de volgende gevallen:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Met de horeca- of leisurelocatie waarmee u contact opneemt (de verwerkingsverantwoordelijke): zij ontvangen uw reserveringsinformatie en communicatie om uw verzoek te verwerken.",
+              "Met subverwerkers die technische diensten verlenen voor de werking van ons platform. Deze partijen zijn contractueel gebonden aan strikte beveiligings- en privacyverplichtingen.",
+              "Met toezichthouders of rechterlijke instanties, indien wij hiertoe wettelijk verplicht zijn.",
+              "Met overheidsinstanties of toezichthouders in geval van nationale veiligheidsverzoeken of andere wettelijke verplichtingen, waaronder verzoeken die voortvloeien uit nationale veiligheidswetgeving."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Wij verkopen uw persoonsgegevens nooit aan derden."
+          },
+          {
+            "type": "h3",
+            "text": "6.1 Subverwerkers"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Categorie",
+              "Waarvoor",
+              "Waar"
+            ],
+            "rows": [
+              [
+                "Hosting en databases",
+                "Het platform en de opslag van gegevens",
+                "EU (Frankfurt)"
+              ],
+              [
+                "Telefonie en berichten",
+                "Gesprekken, gespreksopnamen, SMS en WhatsApp",
+                "EU (Ierland) voor spraak; VS voor SMS en WhatsApp"
+              ],
+              [
+                "Spraakherkenning",
+                "Spraak omzetten naar tekst; niets opgeslagen",
+                "EU"
+              ],
+              [
+                "AI-taalmodellen",
+                "Het gesprek of de e-mail begrijpen en een antwoord opstellen; niet gebruikt voor training",
+                "VS"
+              ],
+              [
+                "Spraaksynthese",
+                "De stem van de digitale assistent",
+                "VS"
+              ],
+              [
+                "E-mailverzending",
+                "Bevestigingen en meldingen",
+                "VS"
+              ],
+              [
+                "Betalingen",
+                "Betalingen afhandelen",
+                "EU/VS"
+              ],
+              [
+                "Bestandsopslag",
+                "Afbeeldingen en documenten",
+                "EU (Stockholm)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Bij geen enkele aanbieder van AI-modellen worden uw gegevens gebruikt om modellen te trainen. Locaties die klant zijn, vinden de namen van alle subverwerkers in onze verwerkersovereenkomst. Anderen kunnen de lijst opvragen via <mail>support@masolution.ai</mail>."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Doorgifte buiten de EER",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Een deel van onze subverwerkers (zie 6.1) verwerkt gegevens in de Verenigde Staten. Wij doen dat alleen met een geldige grondslag: het EU-US Data Privacy Framework (adequaatheidsbesluit van de Europese Commissie) of de door de Europese Commissie goedgekeurde standaardcontractbepalingen (SCC's). Daarnaast beperken wij wat er naar de VS gaat: alleen de tekst die nodig is om te antwoorden, niet gebruikt voor training, en zonder of met korte opslag. Hosting, databases en spraakherkenning blijven in de EU."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Uw rechten",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Recht",
+              "Toelichting"
+            ],
+            "rows": [
+              [
+                "Recht op inzage",
+                "U heeft het recht te weten welke persoonsgegevens wij van u verwerken."
+              ],
+              [
+                "Recht op rectificatie",
+                "U heeft het recht onjuiste of onvolledige gegevens te laten corrigeren."
+              ],
+              [
+                "Recht op gegevenswissing",
+                "U heeft het recht uw gegevens te laten verwijderen, tenzij wij deze moeten bewaren op grond van een wettelijke verplichting."
+              ],
+              [
+                "Recht op beperking van de verwerking",
+                "U heeft het recht de verwerking van uw gegevens te laten beperken in bepaalde omstandigheden."
+              ],
+              [
+                "Recht op gegevensoverdraagbaarheid",
+                "U heeft het recht uw gegevens in een gestructureerd, gangbaar en machineleesbaar formaat te ontvangen."
+              ],
+              [
+                "Recht van bezwaar",
+                "U heeft het recht bezwaar te maken tegen verwerking op grond van gerechtvaardigd belang."
+              ],
+              [
+                "Recht op intrekking van toestemming",
+                "Indien wij uw gegevens verwerken op basis van toestemming (waaronder SMS), heeft u het recht deze te allen tijde in te trekken."
+              ],
+              [
+                "Recht om een klacht in te dienen",
+                "U heeft het recht een klacht in te dienen bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl)."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Voor verzoeken tot verwijdering van uw gegevens kunt u contact opnemen via <mail>support@masolution.ai</mail> onder vermelding van ‘Verzoek gegevenswissing’. Wij bevestigen uw verzoek binnen 5 werkdagen en voeren de verwijdering uit binnen 30 dagen."
+          },
+          {
+            "type": "p",
+            "text": "Om een recht uit te oefenen kunt u contact opnemen via <mail>support@masolution.ai</mail>. Wij reageren binnen 30 dagen op uw verzoek."
+          },
+          {
+            "type": "h3",
+            "text": "8.1 Geautomatiseerde besluitvorming"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution maakt gebruik van AI-agents voor het verwerken van reserveringen, het beantwoorden van vragen en het genereren van suggesties. Deze AI-verwerking leidt niet tot besluiten met rechtsgevolgen of vergelijkbare aanmerkelijke gevolgen voor u als bedoeld in artikel 22 AVG. Alle AI-suggesties worden gecontroleerd door medewerkers van de betreffende locatie. U heeft te allen tijde het recht om menselijke tussenkomst te verzoeken."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Beveiliging en datalekken",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wij treffen passende technische en organisatorische maatregelen om uw persoonsgegevens te beschermen tegen ongeoorloofde toegang, verlies, vernietiging of ongeoorloofde openbaarmaking. Dit omvat onder meer versleuteling van gegevens (in transit en at rest), toegangsbeveiliging, regelmatige back-ups en beveiligingstests."
+          },
+          {
+            "type": "p",
+            "text": "In geval van een inbreuk in verband met persoonsgegevens (datalek) meldt MaSolution dit, waar wettelijk vereist, binnen 72 uur aan de Autoriteit Persoonsgegevens (artikel 33 AVG). Indien het datalek een hoog risico voor uw rechten en vrijheden oplevert, informeren wij u eveneens zo snel mogelijk (artikel 34 AVG)."
+          },
+          {
+            "type": "h3",
+            "text": "9.1 Data Protection Impact Assessment (DPIA)"
+          },
+          {
+            "type": "p",
+            "text": "MaSolution voert, waar vereist op grond van artikel 35 AVG, een gegevensbeschermingseffectbeoordeling (DPIA) uit voor verwerkingen die een hoog risico inhouden. Dit geldt in het bijzonder voor de inzet van AI-verwerking en gespreksopnamen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Cookies",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Onze website plaatst alleen een functioneel cookie dat uw taalkeuze onthoudt, en het dashboard gebruikt een sessiecookie om u ingelogd te houden. Deze cookies zijn noodzakelijk en vragen geen toestemming. Wij gebruiken geen analytische cookies van derden en geen advertentiecookies. Om te zien hoe de website wordt gebruikt, tellen wij paginaweergaven zelf, met een tijdelijk sessienummer dat uw browser wist zodra u het tabblad sluit. Deze gegevens delen wij met niemand."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Wijzigingen in deze privacyverklaring",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wij kunnen deze privacyverklaring van tijd tot tijd bijwerken. De actuele versie is altijd beschikbaar op <privacyLink>masolution.ai/privacy</privacyLink>. Materiele wijzigingen kondigen wij aan via e-mail of via een melding op ons platform, ten minste dertig (30) dagen voor de inwerkingtreding."
+          },
+          {
+            "type": "p",
+            "text": "Eerdere versies van deze privacyverklaring zijn beschikbaar op verzoek via <mail>support@masolution.ai</mail>."
+          }
+        ]
+      }
+    ],
+    "footer": "Maso-IP B.V. handelend onder de naam MaSolution · masolution.ai · <mail>support@masolution.ai</mail> · KvK 42024078"
+  },
+  "terms": {
+    "metaTitle": "Algemene Voorwaarden | MASO",
+    "metaDescription": "Bekijk de algemene voorwaarden van MASO. Alle informatie over onze dienstverlening, aansprakelijkheid en gebruiksvoorwaarden.",
+    "title": "Algemene Voorwaarden",
+    "intro": "Deze Algemene Voorwaarden zijn van toepassing op alle diensten van MaSolution die via masolution.ai worden aangeboden. Door een account aan te maken of een abonnement af te sluiten, ga je akkoord met deze voorwaarden. Lees ze zorgvuldig door voordat je gebruik maakt van onze diensten. MaSolution registreert welke versie je accepteert. Bij een nieuwe versie moet je de gewijzigde voorwaarden opnieuw lezen en accepteren voordat je het Platform verder kunt gebruiken.",
+    "articles": [
+      {
+        "title": "Artikel 1 — Definities",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Term",
+              "Definitie"
+            ],
+            "rows": [
+              [
+                "<b>MaSolution</b>",
+                "Maso-IP B.V., handelend onder de naam MaSolution, gevestigd aan Biezenstraat 20, 6541ZT Nijmegen, ingeschreven bij de KvK onder nummer 42024078."
+              ],
+              [
+                "<b>Klant</b>",
+                "De natuurlijke of rechtspersoon die een account aanmaakt of een abonnement afsluit bij MaSolution."
+              ],
+              [
+                "<b>Platform</b>",
+                "Het MaSolution SaaS-platform, inclusief alle AI-agenten (Bobby, Chat Agent, Mail Agent, Co-Pilot), het dashboard en bijbehorende functionaliteiten, bereikbaar via masolution.ai."
+              ],
+              [
+                "<b>Dienst</b>",
+                "Alle door MaSolution via het Platform aangeboden diensten, waaronder AI-gestuurde voice, chat, e-mail en SMS-communicatie voor de horeca- en leisuresector."
+              ],
+              [
+                "<b>Account</b>",
+                "De persoonlijke omgeving die een Klant aanmaakt om toegang te krijgen tot het Platform."
+              ],
+              [
+                "<b>Abonnement</b>",
+                "De door Klant gekozen betaalde toegang tot het Platform, op basis van de op masolution.ai gepubliceerde abonnementsvormen."
+              ],
+              [
+                "<b>Gebruiker</b>",
+                "Een natuurlijke persoon die namens Klant gebruik maakt van het Platform."
+              ],
+              [
+                "<b>Inhoud</b>",
+                "Alle gegevens, teksten, bestanden, reserveringen en communicatie die Klant of Gebruikers via het Platform invoeren of verwerken."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Artikel 2 — Toepasselijkheid",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "2.1 Deze Algemene Voorwaarden zijn van toepassing op alle aanbiedingen, overeenkomsten en diensten van MaSolution, tenzij uitdrukkelijk schriftelijk anders overeengekomen."
+          },
+          {
+            "type": "p",
+            "text": "2.2 Afwijkingen van deze voorwaarden zijn slechts geldig indien schriftelijk overeengekomen."
+          },
+          {
+            "type": "p",
+            "text": "2.3 De toepasselijkheid van eventuele inkoop- of andere voorwaarden van Klant wordt uitdrukkelijk van de hand gewezen."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 3 — Accountregistratie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "3.1 Om gebruik te maken van het Platform dient Klant een account aan te maken. Klant garandeert dat alle bij registratie verstrekte gegevens juist en volledig zijn."
+          },
+          {
+            "type": "p",
+            "text": "3.2 Klant is verantwoordelijk voor het vertrouwelijk houden van inloggegevens en voor alle activiteiten die plaatsvinden onder het account."
+          },
+          {
+            "type": "p",
+            "text": "3.3 MaSolution behoudt zich het recht voor een account te weigeren, op te schorten of te beeindigen bij vermoeden van misbruik of overtreding van deze voorwaarden."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 4 — Dienstverlening en Pakketten",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "4.1 MaSolution biedt via het Platform AI-gestuurde communicatiediensten aan voor de horeca- en leisuresector. Het huidige aanbod bestaat uit:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "<b>Start</b> — €199/maand excl. BTW: Voice Agent (Bobby), Chat Agent (Charlie), 1.000 belminuten, 100 SMS-berichten, 2 talen ondersteund, dashboard met inzichten en gesprekshistorie, kennisbank.",
+              "<b>Small Business</b> — €320/maand excl. BTW: alles in Start, plus Mail Agent (Max), 1.500 belminuten, 150 SMS-berichten, 4 talen ondersteund, slimme e-mail afhandeling.",
+              "<b>Business X</b> — €399/maand excl. BTW: alles in Small Business, plus 2.500 belminuten, 250 SMS-berichten, 10 talen ondersteund, priority support en onboarding."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aanvullende modules worden op termijn beschikbaar als uitbreiding op elk pakket."
+          },
+          {
+            "type": "p",
+            "text": "4.2 MaSolution spant zich in om de Dienst 24/7 beschikbaar te stellen, maar garandeert geen ononderbroken beschikbaarheid. Geplande onderhoudswerkzaamheden worden, waar mogelijk, ten minste 48 uur vooraf aangekondigd."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 5 — Prijzen en Betaling",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "5.1 Alle prijzen zijn in euro's en exclusief BTW, tenzij anders vermeld."
+          },
+          {
+            "type": "p",
+            "text": "5.2 Betaling geschiedt via automatische incasso (SEPA Direct Debit), iDEAL of creditcard, via onze betalingspartner Stripe."
+          },
+          {
+            "type": "p",
+            "text": "5.3 Bij niet-tijdige betaling is MaSolution gerechtigd de toegang tot het Platform op te schorten tot het verschuldigde bedrag is voldaan."
+          },
+          {
+            "type": "p",
+            "text": "5.4 MaSolution behoudt zich het recht voor prijzen aan te passen. Prijswijzigingen worden ten minste 30 dagen voor inwerkingtreding schriftelijk aangekondigd."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 6 — Looptijd en Opzegging",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "6.1 Maandabonnementen zijn per maand opzegbaar. Jaarabonnementen hebben een looptijd van 12 maanden en worden automatisch verlengd tenzij ten minste 30 dagen voor het einde van de looptijd opgezegd."
+          },
+          {
+            "type": "p",
+            "text": "6.2 Opzegging geschiedt via het dashboard of per e-mail aan info@masolution.ai."
+          },
+          {
+            "type": "p",
+            "text": "6.3 Na opzegging blijft het account actief tot het einde van de lopende factureringsperiode."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 7 — Gebruik van het Platform",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "7.1 Klant gebruikt het Platform uitsluitend voor de doeleinden waarvoor het is bestemd."
+          },
+          {
+            "type": "p",
+            "text": "7.2 Het is Klant niet toegestaan het Platform te gebruiken voor onrechtmatige doeleinden, waaronder maar niet beperkt tot het verspreiden van schadelijke inhoud, het schenden van rechten van derden of het omzeilen van beveiligingsmaatregelen."
+          },
+          {
+            "type": "p",
+            "text": "7.3 Klant is verantwoordelijk voor de rechtmatige inhoud, instructies en gegevens die Klant en Gebruikers via het Platform verwerken, en voor het geven van passende toegangsrechten aan Gebruikers."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 8 — Intellectueel Eigendom",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "8.1 Alle intellectuele eigendomsrechten op het Platform, de software, AI-modellen en documentatie berusten bij MaSolution."
+          },
+          {
+            "type": "p",
+            "text": "8.2 Klant behoudt alle rechten op de Inhoud die via het Platform wordt verwerkt."
+          },
+          {
+            "type": "p",
+            "text": "8.3 Klant verleent MaSolution een beperkte licentie om de Inhoud te verwerken voor zover noodzakelijk voor de uitvoering van de Dienst."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 9 — Privacy en Gegevensverwerking",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "9.1 MaSolution verwerkt persoonsgegevens conform de Algemene Verordening Gegevensbescherming (AVG) en de Privacyverklaring, beschikbaar op masolution.ai/privacy."
+          },
+          {
+            "type": "p",
+            "text": "9.2 Voor zover MaSolution optreedt als verwerker in opdracht van Klant, sluiten partijen een verwerkersovereenkomst."
+          },
+          {
+            "type": "p",
+            "text": "9.3 Wanneer Klant persoonsgegevens van eigen klanten of andere betrokkenen via het Platform verwerkt, blijft Klant verantwoordelijk voor de gekozen doeleinden, rechtsgrondslagen, informatie aan betrokkenen en rechtmatige instructies."
+          },
+          {
+            "type": "p",
+            "text": "9.4 De verwerkersovereenkomst beschrijft onder meer de beveiliging, geheimhouding, subverwerkers en ondersteuning bij verzoeken van betrokkenen. Klant dient deze overeenkomst te accepteren voordat het Platform voor dergelijke verwerkingen wordt gebruikt."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 10 — Aansprakelijkheid",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "10.1 De totale aansprakelijkheid van MaSolution is beperkt tot het bedrag dat Klant in de voorafgaande 12 maanden aan abonnementsgeld heeft betaald."
+          },
+          {
+            "type": "p",
+            "text": "10.2 MaSolution is niet aansprakelijk voor indirecte schade, gevolgschade, gederfde winst of gemiste besparingen."
+          },
+          {
+            "type": "p",
+            "text": "10.3 MaSolution is niet aansprakelijk voor schade als gevolg van onjuiste of onvolledige AI-output. De AI-agents functioneren als ondersteunende hulpmiddelen; de eindverantwoordelijkheid voor beslissingen ligt bij Klant."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 11 — Overmacht",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "11.1 MaSolution is niet gehouden tot nakoming van enige verplichting indien dit wordt verhinderd door overmacht, waaronder storingen in het internet, elektriciteitsnet of telecommunicatienetwerk, overheidsmaatregelen, en storingen bij toeleveranciers."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 12 — Geheimhouding",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "12.1 Partijen verplichten zich tot geheimhouding van alle vertrouwelijke informatie die zij in het kader van de overeenkomst van elkaar ontvangen. Deze verplichting geldt ook na beeeindiging van de overeenkomst."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 13 — Wijzigingen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "13.1 MaSolution behoudt zich het recht voor deze Algemene Voorwaarden te wijzigen. Wijzigingen worden ten minste 30 dagen voor inwerkingtreding aangekondigd."
+          },
+          {
+            "type": "p",
+            "text": "13.2 Indien Klant niet akkoord gaat met de wijziging, heeft Klant het recht het abonnement op te zeggen voor de datum van inwerkingtreding."
+          },
+          {
+            "type": "p",
+            "text": "13.3 Een gewijzigde versie krijgt een nieuw versienummer. MaSolution kan Klant vragen de nieuwe versie opnieuw te lezen en te accepteren. Tot die acceptatie kan de toegang tot het Platform worden beperkt tot de functies die nodig zijn om de wijziging te beoordelen, te accepteren of het abonnement te beëindigen. Verder gebruik geldt niet als vervanging van de vereiste geregistreerde acceptatie."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 14 — Toepasselijk Recht",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "14.1 Op deze Algemene Voorwaarden en alle overeenkomsten tussen MaSolution en Klant is Nederlands recht van toepassing."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 15 — Geschillenbeslechting",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "15.1 Geschillen worden voorgelegd aan de bevoegde rechter in het arrondissement Gelderland."
+          }
+        ]
+      },
+      {
+        "title": "Artikel 16 — Slotbepalingen",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "16.1 Indien een bepaling van deze voorwaarden nietig of vernietigbaar is, laat dit de geldigheid van de overige bepalingen onverlet."
+          },
+          {
+            "type": "p",
+            "text": "16.2 In geval van strijdigheid tussen deze Algemene Voorwaarden en een afzonderlijke overeenkomst prevaleert de afzonderlijke overeenkomst."
+          }
+        ]
+      }
+    ],
+    "acceptance": {
+      "heading": "Door een account aan te maken of een abonnement af te sluiten bij MaSolution verklaar je:",
+      "items": [
+        "Deze Algemene Voorwaarden te hebben gelezen en te accepteren",
+        "De Privacyverklaring te hebben gelezen en begrepen",
+        "Ten minste 18 jaar oud te zijn en bevoegd te zijn namens je organisatie te handelen",
+        "Een nieuwe versie opnieuw te lezen en te accepteren voordat ik het Platform verder gebruik"
+      ],
+      "note": "Alle documenten zijn beschikbaar op masolution.ai/legal"
+    },
+    "footer": "Maso-IP B.V. handelend onder de naam MaSolution · KvK 42024078 · BTW NL869348528B01 · Biezenstraat 20, 6541ZT Nijmegen · masolution.ai/legal"
+  }
+}
