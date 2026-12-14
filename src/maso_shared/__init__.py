@@ -5,6 +5,7 @@ This package provides shared functionality for:
 - Knowledge Base search and context generation
 - Tenant configuration
 - Common utilities
+- Framework-neutral security primitives
 """
 
 from .kb import (
@@ -44,7 +45,20 @@ from .config import (
     TenantConfigStatic,
 )
 
-__version__ = "0.2.0"
+from .security import (
+    AesGcmSecretBox,
+    BackupCode,
+    MfaChallengePurpose,
+    MfaMethod,
+    generate_backup_codes,
+    generate_opaque_token,
+    normalize_backup_code,
+    sha512_digest,
+    totp_provisioning_uri,
+    verify_totp,
+)
+
+__version__ = "0.3.0"
 __all__ = [
     # KB
     "KBSearchEngine",
@@ -72,4 +86,15 @@ __all__ = [
     # Config
     "BaseTenantConfig",
     "TenantConfigStatic",
+    # Security
+    "AesGcmSecretBox",
+    "BackupCode",
+    "MfaChallengePurpose",
+    "MfaMethod",
+    "generate_backup_codes",
+    "generate_opaque_token",
+    "normalize_backup_code",
+    "sha512_digest",
+    "totp_provisioning_uri",
+    "verify_totp",
 ]
