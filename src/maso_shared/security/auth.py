@@ -25,6 +25,10 @@ class SessionExpiredError(ValueError):
     """Raised when a session deadline has passed or is missing."""
 
 
+class AuthClaimsError(ValueError):
+    """Raised when shared authentication claims are malformed or stale."""
+
+
 @dataclass(frozen=True)
 class SessionPolicy:
     """Common authentication lifetime policy for a consuming application."""
@@ -79,6 +83,44 @@ def session_deadline_from_claims(claims: dict[str, Any]) -> datetime:
         return coerce_session_deadline(value)
     except (TypeError, ValueError, OverflowError) as exc:
         raise SessionExpiredError("Token has an invalid absolute session expiry") from exc
+
+
+def auth_version_from_claims(claims: dict[str, Any]) -> int:
+    """Read and validate the credential-generation version from claims."""
+
+    value = claims.get(AUTH_VERSION_CLAIM)
+    if isinstance(value, bool) or value is None:
+        raise AuthClaimsError("Token has no valid authentication version")
+    if isinstance(value, int):
+        version = value
+    elif isinstance(value, str) and value.isdecimal():
+        version = int(value)
+    else:
+        raise AuthClaimsError("Token has no valid authentication version")
+    if version < 0:
+        raise AuthClaimsError("Token has no valid authentication version")
+    return version
+
+
+def validate_auth_claims(
+    claims: dict[str, Any],
+    *,
+    current_version: int | None = None,
+    now: datetime | None = None,
+) -> datetime:
+    """Validate shared claims without knowing a JWT library or user model.
+
+    Applications can use this opt-in helper after their own token signature
+    verification and user lookup. It never performs I/O and fails closed for
+    malformed, expired, or stale claims.
+    """
+
+    deadline = session_deadline_from_claims(claims)
+    remaining_session_ttl(deadline, now=now)
+    token_version = auth_version_from_claims(claims)
+    if current_version is not None and not auth_version_matches(token_version, current_version):
+        raise AuthClaimsError("Authentication version is no longer current")
+    return deadline
 
 
 def remaining_session_ttl(

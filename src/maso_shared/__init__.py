@@ -47,18 +47,27 @@ from .config import (
 
 from .security import (
     AesGcmSecretBox,
+    AuthClaimsError,
     BackupCode,
     MfaChallengePurpose,
     MfaMethod,
+    auth_version_from_claims,
+    auth_version_matches,
     generate_backup_codes,
     generate_opaque_token,
     normalize_backup_code,
+    opaque_token_digest,
+    opaque_token_expires_at,
+    opaque_token_is_valid,
+    opaque_token_matches,
+    sha256_digest,
     sha512_digest,
     totp_provisioning_uri,
+    validate_auth_claims,
     verify_totp,
 )
 
-__version__ = "0.3.0"
+__version__ = "0.5.0"
 __all__ = [
     # KB
     "KBSearchEngine",
@@ -88,13 +97,22 @@ __all__ = [
     "TenantConfigStatic",
     # Security
     "AesGcmSecretBox",
+    "AuthClaimsError",
     "BackupCode",
     "MfaChallengePurpose",
     "MfaMethod",
+    "auth_version_from_claims",
+    "auth_version_matches",
     "generate_backup_codes",
     "generate_opaque_token",
     "normalize_backup_code",
+    "opaque_token_digest",
+    "opaque_token_expires_at",
+    "opaque_token_is_valid",
+    "opaque_token_matches",
+    "sha256_digest",
     "sha512_digest",
     "totp_provisioning_uri",
+    "validate_auth_claims",
     "verify_totp",
 ]

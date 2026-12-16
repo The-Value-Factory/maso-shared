@@ -5,11 +5,17 @@ import pytest
 
 from maso_shared.security import (
     AesGcmSecretBox,
+    AuthClaimsError,
     SessionExpiredError,
     TokenKind,
+    auth_version_from_claims,
     auth_version_matches,
     generate_backup_codes,
     normalize_backup_code,
+    opaque_token_digest,
+    opaque_token_expires_at,
+    opaque_token_is_valid,
+    opaque_token_matches,
     remaining_session_ttl,
     session_claims,
     session_deadline,
@@ -17,6 +23,7 @@ from maso_shared.security import (
     sha512_digest,
     token_expiry,
     totp_provisioning_uri,
+    validate_auth_claims,
     verify_totp,
 )
 
@@ -80,3 +87,32 @@ def test_expired_session_is_rejected() -> None:
     now = datetime(2026, 1, 1, tzinfo=timezone.utc)
     with pytest.raises(SessionExpiredError):
         remaining_session_ttl(now - timedelta(seconds=1), now=now)
+
+
+def test_auth_claim_validation_is_opt_in_and_fails_closed() -> None:
+    now = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    claims = session_claims(3, session_deadline(now))
+
+    assert auth_version_from_claims(claims) == 3
+    assert validate_auth_claims(claims, current_version=3, now=now) == session_deadline(now)
+
+    with pytest.raises(AuthClaimsError):
+        validate_auth_claims(claims, current_version=4, now=now)
+    with pytest.raises(AuthClaimsError):
+        auth_version_from_claims({})
+    with pytest.raises(AuthClaimsError):
+        auth_version_from_claims({"auth_version": 3.5})
+
+
+def test_opaque_token_helpers_compare_and_expire_without_persistence() -> None:
+    now = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    token = "opaque-token"
+    digest = opaque_token_digest(token)
+    expires_at = opaque_token_expires_at(timedelta(hours=1), now=now)
+
+    assert len(digest) == 64
+    assert opaque_token_matches(token, digest)
+    assert not opaque_token_matches("other", digest)
+    assert opaque_token_is_valid(token, digest, expires_at, now=now)
+    assert not opaque_token_is_valid(token, digest, expires_at, now=expires_at)
+    assert not opaque_token_is_valid(token, digest, "not-a-date", now=now)  # type: ignore[arg-type]
